@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Constant uuid="875e708b-0a08-413b-90b8-51ffbb0c1cfd">
+		<InternalInfo>
+			<xr:GeneratedType name="ConstantManager.ТокенЛМ" category="Manager">
+				<xr:TypeId>041d762a-58db-48cf-ab52-1b176536a1a0</xr:TypeId>
+				<xr:ValueId>2242753b-9e7e-4e71-b6a4-8811cb9a28f7</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ConstantValueManager.ТокенЛМ" category="ValueManager">
+				<xr:TypeId>9a78b775-b661-4d51-899c-2d9b20476594</xr:TypeId>
+				<xr:ValueId>24f19f2e-350a-44ef-ac75-62947ec2903e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ConstantValueKey.ТокенЛМ" category="ValueKey">
+				<xr:TypeId>55e9d6aa-2de0-40e8-bae4-0ce2ed3e1ec5</xr:TypeId>
+				<xr:ValueId>5db22811-e05b-4575-8a9a-6adee5c8dd52</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ТокенЛМ</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>0ffcdf40-01bc-487b-a332-034419a47659</ExtendedConfigurationObject>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>100</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Properties>
+	</Constant>
+</MetaDataObject>

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="cb36b2f1-e9e7-4e82-8019-f94dc1c61449">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.Зубы" category="Object">
+				<xr:TypeId>642e3d3f-2036-4827-a6a4-67b38eed474e</xr:TypeId>
+				<xr:ValueId>a88b03b1-38f5-4095-a607-dae323c973ed</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.Зубы" category="Ref">
+				<xr:TypeId>c1b044f6-0115-4e13-a3db-9687335b2080</xr:TypeId>
+				<xr:ValueId>c5ca5659-9d83-4506-bb5d-31c5e0aaa991</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.Зубы" category="Selection">
+				<xr:TypeId>4a2605f7-7987-4e24-b4f7-e61be9630f44</xr:TypeId>
+				<xr:ValueId>08200095-f33e-4c3d-8c8a-4822736ced73</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.Зубы" category="List">
+				<xr:TypeId>8f76d698-2a38-4052-ac72-0260ff99d691</xr:TypeId>
+				<xr:ValueId>e2543dd4-b998-47aa-b7e1-226f86cb3699</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.Зубы" category="Manager">
+				<xr:TypeId>af1dc2fe-29e3-436b-b70a-292f893c14ee</xr:TypeId>
+				<xr:ValueId>cbb4edb2-ac75-4619-9ad3-7ea77b5c3c7e</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>Зубы</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>b734b57b-3536-4266-a829-9deb7cecef45</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

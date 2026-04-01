@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="954f98d3-0c26-424a-a10a-b8ea186786ed">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.Лиды" category="Object">
+				<xr:TypeId>7ef4c511-35fa-4603-940b-65a1db4b8ca3</xr:TypeId>
+				<xr:ValueId>cc09ef05-5e9c-4efd-8dd2-3fea1f0e2809</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.Лиды" category="Ref">
+				<xr:TypeId>9afb2588-103a-468f-8c80-a76b8f7a1201</xr:TypeId>
+				<xr:ValueId>42e4dcc6-bdf2-4893-b318-ca1da3c65ecd</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.Лиды" category="Selection">
+				<xr:TypeId>6e10960f-0a59-4ce4-8c87-192bde52ecf9</xr:TypeId>
+				<xr:ValueId>a9855866-6417-45fd-8506-b27d5f14cd46</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.Лиды" category="List">
+				<xr:TypeId>605e40fe-f605-4f8b-ac8d-e94c5dbfca80</xr:TypeId>
+				<xr:ValueId>f3ee54e9-8dd2-4e7f-a6ff-5c91dd6938d8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.Лиды" category="Manager">
+				<xr:TypeId>b00c8c60-063e-41f6-8440-036544285284</xr:TypeId>
+				<xr:ValueId>08ffeae3-9fb3-4c8d-a450-d62d954c1dae</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>Лиды</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>f997eb86-5468-433d-a88f-666779eb982a</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

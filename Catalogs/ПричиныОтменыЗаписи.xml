@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="75768347-2aa5-4af9-a6f2-1c81e92db9cd">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ПричиныОтменыЗаписи" category="Object">
+				<xr:TypeId>0bc489e6-f1cb-4ba9-9ad8-73fdc67ac9ec</xr:TypeId>
+				<xr:ValueId>bfc463d2-084f-4bb8-80e7-afa8eee86610</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ПричиныОтменыЗаписи" category="Ref">
+				<xr:TypeId>dd5e9ee0-1ce3-4c82-9383-036dd5b2da85</xr:TypeId>
+				<xr:ValueId>27827982-b20c-4abd-8699-ea088511f9b7</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ПричиныОтменыЗаписи" category="Selection">
+				<xr:TypeId>e2d60b54-3379-4b9f-820b-e7b56e0d7719</xr:TypeId>
+				<xr:ValueId>356aa466-c178-424c-810a-88b983081176</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ПричиныОтменыЗаписи" category="List">
+				<xr:TypeId>2e86adac-e79c-4416-8a92-f9aa47b14f1a</xr:TypeId>
+				<xr:ValueId>f456abe4-3b55-4f74-9604-144e6c49b7eb</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ПричиныОтменыЗаписи" category="Manager">
+				<xr:TypeId>f4fecd9c-e04d-4951-a641-7deb82754fa2</xr:TypeId>
+				<xr:ValueId>4877daba-1da2-49cf-8718-6cbb25fd5c17</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ПричиныОтменыЗаписи</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>1287b34d-d387-4571-ac76-4fc039217596</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

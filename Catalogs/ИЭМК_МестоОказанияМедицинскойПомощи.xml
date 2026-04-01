@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="bbb5a435-39c9-42f3-9c51-a9ebbf1ca487">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ИЭМК_МестоОказанияМедицинскойПомощи" category="Object">
+				<xr:TypeId>7eecccca-e0cd-45d8-a4ab-70eee4710338</xr:TypeId>
+				<xr:ValueId>9f4bc98f-d525-4f7c-8250-fb374ee7d3d5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ИЭМК_МестоОказанияМедицинскойПомощи" category="Ref">
+				<xr:TypeId>73cd22e2-af00-4f5f-9820-91dde7c19d62</xr:TypeId>
+				<xr:ValueId>42cd364b-3fe3-40b7-a0aa-5dcc5b36b9ee</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ИЭМК_МестоОказанияМедицинскойПомощи" category="Selection">
+				<xr:TypeId>4f9173d0-a591-4dbb-b536-e166ff5a0f98</xr:TypeId>
+				<xr:ValueId>ef97d1d4-4d66-4817-84e8-669dc04ba2a2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ИЭМК_МестоОказанияМедицинскойПомощи" category="List">
+				<xr:TypeId>3daf273a-f719-4124-a41e-ad81438e9a6a</xr:TypeId>
+				<xr:ValueId>2567104d-df3b-4ffa-a21a-f6c9c660eae1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ИЭМК_МестоОказанияМедицинскойПомощи" category="Manager">
+				<xr:TypeId>031c7497-5278-4b30-85ff-e26675c22972</xr:TypeId>
+				<xr:ValueId>0dd9fcff-80ad-4bbb-b245-e30a8a9332ca</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ИЭМК_МестоОказанияМедицинскойПомощи</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>ea4517cd-04bc-4102-a8b8-349577e4a10b</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

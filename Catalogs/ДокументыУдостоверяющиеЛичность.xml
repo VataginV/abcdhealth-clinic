@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="361b7d93-3cad-4951-854e-034c51bd70bd">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ДокументыУдостоверяющиеЛичность" category="Object">
+				<xr:TypeId>c8b1aba5-a3a2-445a-9d36-8a52966db521</xr:TypeId>
+				<xr:ValueId>02fea63e-92e9-4aef-93d1-64694ef24cb1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ДокументыУдостоверяющиеЛичность" category="Ref">
+				<xr:TypeId>767f442b-a941-4cad-9ede-868ac66435cc</xr:TypeId>
+				<xr:ValueId>613016aa-bad4-43c4-992c-3d3499ed10d8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ДокументыУдостоверяющиеЛичность" category="Selection">
+				<xr:TypeId>c7e7df75-630e-4161-9a4d-41527d1946ec</xr:TypeId>
+				<xr:ValueId>1d6dad9b-8e53-4e6a-b3cd-40c1819395f5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ДокументыУдостоверяющиеЛичность" category="List">
+				<xr:TypeId>90e5e672-4f46-403a-aeb2-d1ffab9e3765</xr:TypeId>
+				<xr:ValueId>b8c49522-a926-4827-b7ed-2a93f10dee8d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ДокументыУдостоверяющиеЛичность" category="Manager">
+				<xr:TypeId>80f94026-22fc-404b-a2f2-b8e41cc1bcd8</xr:TypeId>
+				<xr:ValueId>e17f19b3-830e-4fe8-9f81-83d05a3e057c</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ДокументыУдостоверяющиеЛичность</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>b6ed7eec-61a5-4e40-87c8-96ed4b5a72c4</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

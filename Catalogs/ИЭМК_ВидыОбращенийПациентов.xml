@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="ce8bbbe2-1da9-4bf2-8b8a-a15f733d1a80">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ИЭМК_ВидыОбращенийПациентов" category="Object">
+				<xr:TypeId>d9ce4685-6a00-4d85-bf05-ee67f4f37166</xr:TypeId>
+				<xr:ValueId>5b0aa7ca-e4f3-46c3-b6fd-154aa827ecf2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ИЭМК_ВидыОбращенийПациентов" category="Ref">
+				<xr:TypeId>6c105160-c856-4def-b084-f4c167765caf</xr:TypeId>
+				<xr:ValueId>b81efd14-2e71-499b-9012-4da7c8c3abbd</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ИЭМК_ВидыОбращенийПациентов" category="Selection">
+				<xr:TypeId>7daa591e-3525-444d-a18b-f33265adcfdb</xr:TypeId>
+				<xr:ValueId>5a527e6a-3c2e-4498-8c27-27e54c0332b4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ИЭМК_ВидыОбращенийПациентов" category="List">
+				<xr:TypeId>848efd9f-78d8-4369-883d-e5256790c653</xr:TypeId>
+				<xr:ValueId>701da320-3cd7-4cf2-a041-9b5a4ee39c99</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ИЭМК_ВидыОбращенийПациентов" category="Manager">
+				<xr:TypeId>cd8f6eb5-b54b-4632-b884-10c8df0f2b7a</xr:TypeId>
+				<xr:ValueId>dcf0b01f-dbcd-426f-84e5-45faf6662dcd</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ИЭМК_ВидыОбращенийПациентов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>40ddc396-79bf-4645-a408-69c42ae21070</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

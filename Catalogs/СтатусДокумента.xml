@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="6ccf5d45-c31a-4279-8df8-938724b934bb">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.СтатусДокумента" category="Object">
+				<xr:TypeId>e32c9fac-6fb8-4e58-ae55-9987910554cb</xr:TypeId>
+				<xr:ValueId>74be6693-2946-425c-bcdd-83c7d6387e57</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.СтатусДокумента" category="Ref">
+				<xr:TypeId>99072551-7a2f-4409-85e3-80e09318e79e</xr:TypeId>
+				<xr:ValueId>f981f1ae-0854-4005-b878-3dfeffaba779</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.СтатусДокумента" category="Selection">
+				<xr:TypeId>ccee38db-b9cc-46c6-875e-47c2435e78cc</xr:TypeId>
+				<xr:ValueId>4546a07d-e3ef-456d-ae05-4eee699d3fbe</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.СтатусДокумента" category="List">
+				<xr:TypeId>0fb804eb-e781-4bf4-b792-7be69bb5e7b2</xr:TypeId>
+				<xr:ValueId>6e0eac14-33df-428d-961f-1445914eb5c8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.СтатусДокумента" category="Manager">
+				<xr:TypeId>19e78d64-2b3d-4b52-a94a-5b68f5104bca</xr:TypeId>
+				<xr:ValueId>50b3567f-c284-4d9c-90d0-59442efef373</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СтатусДокумента</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>940b51ec-3079-4aac-8039-a1df3e882440</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

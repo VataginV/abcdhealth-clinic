@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="ea7d0e70-8be0-4c69-8e13-54d790ba10ef">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.лабАнализы" category="Object">
+				<xr:TypeId>725dbdd6-d68e-4206-839b-2ee10fcc9f13</xr:TypeId>
+				<xr:ValueId>d5b3442d-02a9-43c6-b0cf-ad5ff801a411</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.лабАнализы" category="Ref">
+				<xr:TypeId>87657fc2-9a70-4718-8cda-09fcbfca6211</xr:TypeId>
+				<xr:ValueId>a3009219-f556-4242-a946-323d61bb5890</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.лабАнализы" category="Selection">
+				<xr:TypeId>bd24f137-2173-4174-8526-94842c75aaf9</xr:TypeId>
+				<xr:ValueId>2bd0713c-2af1-49e8-97e1-36ef134f3508</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.лабАнализы" category="List">
+				<xr:TypeId>73a00438-b2c9-4b27-b797-1f1308dad6b5</xr:TypeId>
+				<xr:ValueId>a061a1b7-0bde-42ae-885a-4ebdd6e628e3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.лабАнализы" category="Manager">
+				<xr:TypeId>db6e8697-8c8e-43ed-ae7c-80005167f55f</xr:TypeId>
+				<xr:ValueId>441c76c0-fabe-4afa-9d1b-8814a76f654b</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>лабАнализы</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>fe13fec6-87ea-45cd-9bb9-0499649ebef3</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

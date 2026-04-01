@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="6b89d790-c3d0-4a26-b0ff-bf163a7e3e79">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.RMZ_ПрофессииРабочихИДолжностейСлужащих" category="Object">
+				<xr:TypeId>47142755-33b9-48a3-adfe-18c5417ffef7</xr:TypeId>
+				<xr:ValueId>21925d78-6973-4d0a-8e14-757d8fb595da</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.RMZ_ПрофессииРабочихИДолжностейСлужащих" category="Ref">
+				<xr:TypeId>bb3f43ad-8fe8-424a-91b6-9fd4687d390b</xr:TypeId>
+				<xr:ValueId>22973094-c0af-4b4e-a7c2-5b5875906657</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.RMZ_ПрофессииРабочихИДолжностейСлужащих" category="Selection">
+				<xr:TypeId>9b238541-9f1c-4c8b-9439-df2b32c63cf4</xr:TypeId>
+				<xr:ValueId>893406fc-516a-4b46-a9ad-0beace904139</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.RMZ_ПрофессииРабочихИДолжностейСлужащих" category="List">
+				<xr:TypeId>1aa69959-866d-47bd-8d6c-95b87c5ab628</xr:TypeId>
+				<xr:ValueId>c1360874-07dc-49f0-971b-3b03e9c501cf</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.RMZ_ПрофессииРабочихИДолжностейСлужащих" category="Manager">
+				<xr:TypeId>43cd3cac-b7a5-4dfe-981e-9fea83aae07f</xr:TypeId>
+				<xr:ValueId>8923bebf-05ca-492b-b938-5149bb19b19e</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>RMZ_ПрофессииРабочихИДолжностейСлужащих</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>28ce5004-bd20-42bc-a7de-dd230b51f3c4</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

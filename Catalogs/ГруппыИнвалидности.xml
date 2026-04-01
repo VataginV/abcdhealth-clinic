@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="738d21d8-532f-4aec-a963-d3694982d5ea">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ГруппыИнвалидности" category="Object">
+				<xr:TypeId>f8e7fb40-22b6-4f44-ad17-b362d64ad45c</xr:TypeId>
+				<xr:ValueId>e9b1eabd-8888-41ae-b297-5e63ba43da37</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ГруппыИнвалидности" category="Ref">
+				<xr:TypeId>5360dbe5-2450-4408-8164-dc45dba52670</xr:TypeId>
+				<xr:ValueId>926ca204-77d5-49b7-8c8f-d6574b180c0e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ГруппыИнвалидности" category="Selection">
+				<xr:TypeId>60edef69-a751-4d41-b83b-f0a95e580ddc</xr:TypeId>
+				<xr:ValueId>c8b2da93-94fc-4d63-9d0b-2ee5cce31609</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ГруппыИнвалидности" category="List">
+				<xr:TypeId>3a544135-2fd6-4af4-9d29-066995e34721</xr:TypeId>
+				<xr:ValueId>40b54a36-5e5f-4ae3-9e21-94ea5020117c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ГруппыИнвалидности" category="Manager">
+				<xr:TypeId>76e32a94-6e40-4f80-b58d-2a8d89f479e0</xr:TypeId>
+				<xr:ValueId>da747c5a-75d1-442b-921d-288546085e86</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ГруппыИнвалидности</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>2cd51280-39e3-4d2f-99fa-e75996d9b1a9</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

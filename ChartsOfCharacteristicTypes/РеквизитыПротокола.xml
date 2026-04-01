@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<ChartOfCharacteristicTypes uuid="37fbe490-0d92-4273-9a4a-0f8be79c3c37">
+		<InternalInfo>
+			<xr:GeneratedType name="ChartOfCharacteristicTypesObject.РеквизитыПротокола" category="Object">
+				<xr:TypeId>e62e108f-6a5f-431f-960c-06a528aa3aaf</xr:TypeId>
+				<xr:ValueId>fcf09b50-a621-494b-8c75-3753a3cd9bc9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ChartOfCharacteristicTypesRef.РеквизитыПротокола" category="Ref">
+				<xr:TypeId>a790a99d-e063-46e9-b0f2-b0643754f08f</xr:TypeId>
+				<xr:ValueId>5559ae64-052c-4cca-99f2-404263b32ccc</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ChartOfCharacteristicTypesSelection.РеквизитыПротокола" category="Selection">
+				<xr:TypeId>b8ca4fd5-146b-488c-bb6e-757504c1a31d</xr:TypeId>
+				<xr:ValueId>99784706-c162-40c4-ac2e-30ac9ab6efbe</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ChartOfCharacteristicTypesList.РеквизитыПротокола" category="List">
+				<xr:TypeId>5ed49a7e-5c55-46f8-9e54-862671d8db83</xr:TypeId>
+				<xr:ValueId>6c805542-38bd-4a85-966b-f335bc52c05b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="Characteristic.РеквизитыПротокола" category="Characteristic">
+				<xr:TypeId>7e115173-3656-40f5-891d-782652a42ae7</xr:TypeId>
+				<xr:ValueId>d994ebfc-73b2-4eb3-8574-e255f35005b9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ChartOfCharacteristicTypesManager.РеквизитыПротокола" category="Manager">
+				<xr:TypeId>39e4c439-60ee-455c-baba-c8dbe73b5533</xr:TypeId>
+				<xr:ValueId>8f9bd43c-ae4c-45a0-b4d6-0959491c4a14</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>РеквизитыПротокола</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>ed0fa2df-d125-44ed-8418-a6ae1e25b76c</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</ChartOfCharacteristicTypes>
+</MetaDataObject>

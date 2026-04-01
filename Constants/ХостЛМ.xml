@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Constant uuid="07bcf697-92f3-4f99-bf41-375a81ed10a4">
+		<InternalInfo>
+			<xr:GeneratedType name="ConstantManager.ХостЛМ" category="Manager">
+				<xr:TypeId>b04d4ead-f4c3-40c0-a3a8-31498d349bca</xr:TypeId>
+				<xr:ValueId>23299be6-5311-4a39-bcb6-2e233cfee21b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ConstantValueManager.ХостЛМ" category="ValueManager">
+				<xr:TypeId>042a428a-2cc0-47fe-9985-1403ac34932f</xr:TypeId>
+				<xr:ValueId>f802eefd-102d-4828-a86a-f74bbd105f7c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ConstantValueKey.ХостЛМ" category="ValueKey">
+				<xr:TypeId>e12b26cd-3122-4b5b-999d-ccccc34ec822</xr:TypeId>
+				<xr:ValueId>715cacf7-0c81-475b-80c5-5016043cb7e7</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ХостЛМ</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>c9d06d4b-59f2-4fb8-9c05-2c120d25ef3d</ExtendedConfigurationObject>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>100</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Properties>
+	</Constant>
+</MetaDataObject>

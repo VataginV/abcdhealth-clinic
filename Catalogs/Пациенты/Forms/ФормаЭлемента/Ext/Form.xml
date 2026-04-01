@@ -1,0 +1,4580 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Редактирование пациента</v8:content>
+		</v8:item>
+	</Title>
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<AutoTitle>false</AutoTitle>
+	<AutoURL>false</AutoURL>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen" callType="Before">ЛМ_ПриОткрытииПеред</Event>
+		<Event name="OnOpen" callType="After">ЛМ_ПриОткрытииПосле</Event>
+		<Event name="OnCreateAtServer" callType="After">ЛМ_ПриСозданииНаСервереПосле</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаФон" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа фон</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа фон</v8:content>
+				</v8:item>
+			</ToolTip>
+			<HorizontalStretch>true</HorizontalStretch>
+			<VerticalStretch>true</VerticalStretch>
+			<Group>Vertical</Group>
+			<ShowTitle>false</ShowTitle>
+			<BackColor>0:23085896-9a9b-41d2-8630-a0c41a8f1b47</BackColor>
+			<ExtendedTooltip name="ГруппаФонРасширеннаяПодсказка" id="2"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаПанельКнопок" id="84">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа панель кнопок</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа панель кнопок</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Height>3</Height>
+					<HorizontalStretch>true</HorizontalStretch>
+					<VerticalStretch>false</VerticalStretch>
+					<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+					<HorizontalAlign>Right</HorizontalAlign>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПанельКнопокРасширеннаяПодсказка" id="85"/>
+					<ChildItems>
+						<Button name="КнопкаСохранить" id="89">
+							<Type>UsualButton</Type>
+							<Representation>Text</Representation>
+							<CommandName>0</CommandName>
+							<TextColor>#FFFFFF</TextColor>
+							<BackColor>style:НовыйЦветПодтверждения</BackColor>
+							<BorderColor>style:НовыйЦветПодтверждения</BorderColor>
+							<Font ref="style:НовыйШрифтАкцента" kind="StyleItem"/>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Сохранить</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="КнопкаСохранитьРасширеннаяПодсказка" id="90"/>
+						</Button>
+						<Button name="КнопкаОтменить" id="91">
+							<Type>UsualButton</Type>
+							<CommandName>0</CommandName>
+							<TextColor>style:НовыйЦветТекста</TextColor>
+							<BackColor>#FFFFFF</BackColor>
+							<BorderColor>style:FormBackColor</BorderColor>
+							<Font ref="style:НовыйШрифтАкцента" kind="StyleItem"/>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Отменить</v8:content>
+								</v8:item>
+							</Title>
+							<ShapeRepresentation>None</ShapeRepresentation>
+							<ExtendedTooltip name="КнопкаОтменитьРасширеннаяПодсказка" id="92"/>
+						</Button>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаОсновныеДанные" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа основные данные</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа основные данные</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ShowTitle>false</ShowTitle>
+					<ThroughAlign>Use</ThroughAlign>
+					<ExtendedTooltip name="ГруппаОсновныеДанныеРасширеннаяПодсказка" id="7"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаНомерКарты" id="26">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номер карты</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номер карты</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаНомерКартыРасширеннаяПодсказка" id="27"/>
+							<ChildItems>
+								<LabelDecoration name="нНомерКарты" id="81">
+									<Width>20</Width>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Номер карты</v8:content>
+										</v8:item>
+									</Title>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<ContextMenu name="нНомерКартыКонтекстноеМеню" id="82"/>
+									<ExtendedTooltip name="нНомерКартыРасширеннаяПодсказка" id="83"/>
+								</LabelDecoration>
+								<InputField name="НомерКарты" id="8">
+									<DataPath>Объект.НомерКарты</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TitleLocation>None</TitleLocation>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="НомерКартыКонтекстноеМеню" id="9"/>
+									<ExtendedTooltip name="НомерКартыРасширеннаяПодсказка" id="10"/>
+								</InputField>
+								<InputField name="ДатаДоговора" id="380">
+									<DataPath>Объект.ДатаДоговора</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TextEdit>false</TextEdit>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ДатаДоговораКонтекстноеМеню" id="402"/>
+									<ExtendedTooltip name="ДатаДоговораРасширеннаяПодсказка" id="403"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаФамилия" id="43">
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номер карты</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаФамилияРасширеннаяПодсказка" id="44"/>
+							<ChildItems>
+								<LabelDecoration name="нФамилия" id="78">
+									<Width>20</Width>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Фамилия</v8:content>
+										</v8:item>
+									</Title>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<ContextMenu name="нФамилияКонтекстноеМеню" id="79"/>
+									<ExtendedTooltip name="нФамилияРасширеннаяПодсказка" id="80"/>
+								</LabelDecoration>
+								<InputField name="Фамилия" id="11">
+									<DataPath>Объект.Фамилия</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TitleLocation>None</TitleLocation>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ФамилияКонтекстноеМеню" id="12"/>
+									<ExtendedTooltip name="ФамилияРасширеннаяПодсказка" id="13"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаИмя" id="53">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа имя</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номер карты</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаИмяРасширеннаяПодсказка" id="54"/>
+							<ChildItems>
+								<LabelDecoration name="нИмя" id="55">
+									<Width>20</Width>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Имя</v8:content>
+										</v8:item>
+									</Title>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<ContextMenu name="нИмяКонтекстноеМеню" id="56"/>
+									<ExtendedTooltip name="нИмяРасширеннаяПодсказка" id="57"/>
+								</LabelDecoration>
+								<InputField name="Имя" id="14">
+									<DataPath>Объект.Имя</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TitleLocation>None</TitleLocation>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ИмяКонтекстноеМеню" id="15"/>
+									<ExtendedTooltip name="ИмяРасширеннаяПодсказка" id="16"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаОтчество" id="48">
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номер карты</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаОтчествоРасширеннаяПодсказка" id="49"/>
+							<ChildItems>
+								<LabelDecoration name="нОтчество" id="50">
+									<Width>20</Width>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Отчество</v8:content>
+										</v8:item>
+									</Title>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<ContextMenu name="нОтчествоКонтекстноеМеню" id="51"/>
+									<ExtendedTooltip name="нОтчествоРасширеннаяПодсказка" id="52"/>
+								</LabelDecoration>
+								<InputField name="Отчество" id="17">
+									<DataPath>Объект.Отчество</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TitleLocation>None</TitleLocation>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ОтчествоКонтекстноеМеню" id="18"/>
+									<ExtendedTooltip name="ОтчествоРасширеннаяПодсказка" id="19"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаДатаРождения" id="58">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа дата рождения</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номер карты</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаДатаРожденияРасширеннаяПодсказка" id="59"/>
+							<ChildItems>
+								<LabelDecoration name="нДатаРождения" id="60">
+									<Width>20</Width>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Дата рождения</v8:content>
+										</v8:item>
+									</Title>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<ContextMenu name="нДатаРожденияКонтекстноеМеню" id="61"/>
+									<ExtendedTooltip name="нДатаРожденияРасширеннаяПодсказка" id="62"/>
+								</LabelDecoration>
+								<InputField name="ДатаРождения" id="20">
+									<DataPath>Объект.ДатаРождения</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TitleLocation>None</TitleLocation>
+									<DropListButton>false</DropListButton>
+									<ChoiceButton>true</ChoiceButton>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ДатаРожденияКонтекстноеМеню" id="21"/>
+									<ExtendedTooltip name="ДатаРожденияРасширеннаяПодсказка" id="22"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаПол" id="63">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа пол</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номер карты</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаПолРасширеннаяПодсказка" id="64"/>
+							<ChildItems>
+								<LabelDecoration name="нПол" id="65">
+									<Width>20</Width>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Пол</v8:content>
+										</v8:item>
+									</Title>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<ContextMenu name="нПолКонтекстноеМеню" id="66"/>
+									<ExtendedTooltip name="нПолРасширеннаяПодсказка" id="67"/>
+								</LabelDecoration>
+								<RadioButtonField name="Пол" id="3">
+									<DataPath>Объект.Пол</DataPath>
+									<SkipOnInput>true</SkipOnInput>
+									<TitleTextColor>style:ЦветТекстаОсновной</TitleTextColor>
+									<TitleFont ref="style:ШрифтТекстаВыд" height="14" kind="StyleItem"/>
+									<TitleLocation>None</TitleLocation>
+									<RadioButtonType>Auto</RadioButtonType>
+									<ChoiceList>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Мужской</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xr:DesignTimeRef">Enum.Пол.EnumValue.Мужской</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Женский</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xr:DesignTimeRef">Enum.Пол.EnumValue.Женский</Value>
+											</xr:Value>
+										</xr:Item>
+									</ChoiceList>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TextColor>style:ЦветТекстаОсновной</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<ContextMenu name="ПолКонтекстноеМеню" id="4"/>
+									<ExtendedTooltip name="ПолРасширеннаяПодсказка" id="5"/>
+								</RadioButtonField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаПеревод" id="328">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ввод перевода</v8:content>
+								</v8:item>
+							</Title>
+							<TitleTextColor>style:ЦветТекстаОсновной</TitleTextColor>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа перевод</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Collapsible</Behavior>
+							<CollapsedRepresentationTitle>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Добавить перевод ФИО</v8:content>
+								</v8:item>
+							</CollapsedRepresentationTitle>
+							<Collapsed>true</Collapsed>
+							<ControlRepresentation>Picture</ControlRepresentation>
+							<ExtendedTooltip name="ГруппаПереводРасширеннаяПодсказка" id="329"/>
+							<ChildItems>
+								<InputField name="ПереводФамилия" id="330">
+									<DataPath>Объект.ПереводФамилия</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Фамилия (en)</v8:content>
+										</v8:item>
+									</Title>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ПереводФамилияКонтекстноеМеню" id="331"/>
+									<ExtendedTooltip name="ПереводФамилияРасширеннаяПодсказка" id="332"/>
+								</InputField>
+								<InputField name="ПереводИмя" id="333">
+									<DataPath>Объект.ПереводИмя</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Имя (en)</v8:content>
+										</v8:item>
+									</Title>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ПереводИмяКонтекстноеМеню" id="334"/>
+									<ExtendedTooltip name="ПереводИмяРасширеннаяПодсказка" id="335"/>
+								</InputField>
+								<InputField name="ПереводОтчество" id="336">
+									<DataPath>Объект.ПереводОтчество</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Отчество (en)</v8:content>
+										</v8:item>
+									</Title>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ПереводОтчествоКонтекстноеМеню" id="337"/>
+									<ExtendedTooltip name="ПереводОтчествоРасширеннаяПодсказка" id="338"/>
+								</InputField>
+								<InputField name="ПереводГражданство" id="360">
+									<DataPath>Объект.ПереводГражданство</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Гражданство (en)</v8:content>
+										</v8:item>
+									</Title>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ПереводГражданствоКонтекстноеМеню" id="361"/>
+									<ExtendedTooltip name="ПереводГражданствоРасширеннаяПодсказка" id="362"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаЗаметки" id="68">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа заметки</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номер карты</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаЗаметкиРасширеннаяПодсказка" id="69"/>
+							<ChildItems>
+								<LabelDecoration name="нЗаметки" id="70">
+									<Width>20</Width>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Заметки</v8:content>
+										</v8:item>
+									</Title>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<ContextMenu name="нЗаметкиКонтекстноеМеню" id="71"/>
+									<ExtendedTooltip name="нЗаметкиРасширеннаяПодсказка" id="72"/>
+								</LabelDecoration>
+								<InputField name="Дополнительно" id="23">
+									<DataPath>Объект.Дополнительно</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Заметки</v8:content>
+										</v8:item>
+									</Title>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TitleLocation>None</TitleLocation>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Height>3</Height>
+									<AutoMaxHeight>false</AutoMaxHeight>
+									<MaxHeight>3</MaxHeight>
+									<MultiLine>true</MultiLine>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ДополнительноКонтекстноеМеню" id="24"/>
+									<ExtendedTooltip name="ДополнительноРасширеннаяПодсказка" id="25"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаВидПациента" id="275">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа вид пациента</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номер карты</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаВидПациентаРасширеннаяПодсказка" id="276"/>
+							<ChildItems>
+								<LabelDecoration name="нВидПациента" id="277">
+									<Width>20</Width>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Вид пациента</v8:content>
+										</v8:item>
+									</Title>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<ContextMenu name="нВидПациентаКонтекстноеМеню" id="278"/>
+									<ExtendedTooltip name="нВидПациентаРасширеннаяПодсказка" id="279"/>
+								</LabelDecoration>
+								<InputField name="ВидПациента" id="280">
+									<DataPath>Объект.ВидПациента</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TitleLocation>None</TitleLocation>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<DropListButton>false</DropListButton>
+									<ChoiceButton>true</ChoiceButton>
+									<ChoiceButtonRepresentation>ShowInInputField</ChoiceButtonRepresentation>
+									<OpenButton>false</OpenButton>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ВидПациентаКонтекстноеМеню" id="281"/>
+									<ExtendedTooltip name="ВидПациентаРасширеннаяПодсказка" id="282"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа4" id="314">
+							<TitleFont ref="style:NormalTextFont" faceName="Arial" height="12" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+							<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="315"/>
+							<ChildItems>
+								<InputField name="ГлаваCемьи" id="436">
+									<DataPath>Объект.ГлавныйЛМ</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ГлаваCемьиКонтекстноеМеню" id="437"/>
+									<ExtendedTooltip name="ГлаваCемьиРасширеннаяПодсказка" id="438"/>
+								</InputField>
+								<CheckBoxField name="ЧатБотЛМ" id="319">
+									<DataPath>Объект.ЧатБотЛМ</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ЧатБотЛМКонтекстноеМеню" id="320"/>
+									<ExtendedTooltip name="ЧатБотЛМРасширеннаяПодсказка" id="321"/>
+								</CheckBoxField>
+								<InputField name="СегментЛМ" id="316">
+									<DataPath>Объект.СегментЛМ</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<Font ref="style:NormalTextFont" height="12" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<ContextMenu name="СегментЛМКонтекстноеМеню" id="317"/>
+									<ExtendedTooltip name="СегментЛМРасширеннаяПодсказка" id="318"/>
+									<Events>
+										<Event name="OnChange" callType="After">ЛМ_СегментЛМПриИзмененииПосле</Event>
+									</Events>
+								</InputField>
+								<InputField name="ДатаЛМ" id="322">
+									<DataPath>Объект.ДатаЛМ</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<ContextMenu name="ДатаЛМКонтекстноеМеню" id="323"/>
+									<ExtendedTooltip name="ДатаЛМРасширеннаяПодсказка" id="324"/>
+								</InputField>
+								<LabelDecoration name="нДополнительныеТелефоны" id="349">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Дополнительные телефоны</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="нДополнительныеТелефоныКонтекстноеМеню" id="350"/>
+									<ExtendedTooltip name="нДополнительныеТелефоныРасширеннаяПодсказка" id="351"/>
+								</LabelDecoration>
+								<LabelDecoration name="Декорация1" id="354">
+									<Width>3</Width>
+									<ContextMenu name="Декорация1КонтекстноеМеню" id="355"/>
+									<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="356"/>
+								</LabelDecoration>
+								<LabelDecoration name="ДекорацияДобавитьДополнительныйТелефон" id="341">
+									<TextColor>style:НовыйЦветДействия</TextColor>
+									<Font ref="style:НовыйШрифт" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>+ Добавить дополнительный телефон</v8:content>
+										</v8:item>
+									</Title>
+									<Hyperlink>true</Hyperlink>
+									<ContextMenu name="ДекорацияДобавитьДополнительныйТелефонКонтекстноеМеню" id="342"/>
+									<ExtendedTooltip name="ДекорацияДобавитьДополнительныйТелефонРасширеннаяПодсказка" id="343"/>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаКонтакты" id="93">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа контакты</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа контакты</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаКонтактыРасширеннаяПодсказка" id="94"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаПоляКонтактов" id="113">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Контакты</v8:content>
+								</v8:item>
+							</Title>
+							<TitleTextColor>style:НовыйЦветДействия</TitleTextColor>
+							<TitleFont ref="style:НовыйШрифтАкцента" kind="StyleItem"/>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа поля контактов</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Collapsible</Behavior>
+							<CollapsedRepresentationTitle>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Контакты</v8:content>
+								</v8:item>
+							</CollapsedRepresentationTitle>
+							<ControlRepresentation>Picture</ControlRepresentation>
+							<ExtendedTooltip name="ГруппаПоляКонтактовРасширеннаяПодсказка" id="114"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаКонтактыТелефон" id="125">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа контакты телефон</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа номер карты</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаКонтактыТелефонРасширеннаяПодсказка" id="126"/>
+									<ChildItems>
+										<LabelDecoration name="нКонтактыТелефон" id="127">
+											<Width>20</Width>
+											<TextColor>style:НовыйЦветТекста</TextColor>
+											<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Телефон</v8:content>
+												</v8:item>
+											</Title>
+											<BorderColor>style:НовыйЦветРамки</BorderColor>
+											<ContextMenu name="нКонтактыТелефонКонтекстноеМеню" id="128"/>
+											<ExtendedTooltip name="нКонтактыТелефонРасширеннаяПодсказка" id="129"/>
+										</LabelDecoration>
+										<InputField name="Телефон" id="149">
+											<DataPath>Объект.Телефон</DataPath>
+											<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+											<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+											<TitleLocation>None</TitleLocation>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>12</MaxWidth>
+											<Mask>+7(999)999-99-99</Mask>
+											<TextColor>style:НовыйЦветТекста</TextColor>
+											<BorderColor>style:НовыйЦветРамки</BorderColor>
+											<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+											<ContextMenu name="ТелефонКонтекстноеМеню" id="150"/>
+											<ExtendedTooltip name="ТелефонРасширеннаяПодсказка" id="151"/>
+										</InputField>
+										<Button name="РаспечататьПароль" id="366">
+											<Type>UsualButton</Type>
+											<Representation>PictureAndText</Representation>
+											<CommandName>0</CommandName>
+											<TextColor>style:НовыйЦветТекстаСветлый</TextColor>
+											<BackColor>style:НовыйЦветДействия</BackColor>
+											<BorderColor>style:НовыйЦветДействия</BorderColor>
+											<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+											<Picture>
+												<xr:Ref>StdPicture.Print</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<Shape>Oval</Shape>
+											<ExtendedTooltip name="РаспечататьПарольРасширеннаяПодсказка" id="367"/>
+										</Button>
+										<Button name="Позвонить" id="176">
+											<Type>UsualButton</Type>
+											<TitleHeight>1</TitleHeight>
+											<Representation>Picture</Representation>
+											<MaxWidth>1</MaxWidth>
+											<MaxHeight>1</MaxHeight>
+											<CommandName>0</CommandName>
+											<ShapeRepresentation>None</ShapeRepresentation>
+											<ExtendedTooltip name="ПозвонитьРасширеннаяПодсказка" id="177"/>
+										</Button>
+										<LabelDecoration name="нПароль" id="188">
+											<TextColor>style:НовыйЦветДействия</TextColor>
+											<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Выслать пароль для личного кабинета (SMS)</v8:content>
+												</v8:item>
+											</Title>
+											<Hyperlink>true</Hyperlink>
+											<ContextMenu name="нПарольКонтекстноеМеню" id="189"/>
+											<ExtendedTooltip name="нПарольРасширеннаяПодсказка" id="190"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаДополнительныеТелефоны" id="339">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Дополнительные телефоны</v8:content>
+										</v8:item>
+									</Title>
+									<TitleTextColor>style:НовыйЦветДействия</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа дополнительные телефоны</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаДополнительныеТелефоныРасширеннаяПодсказка" id="340"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаТелефоны" id="344">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа телефоны</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа телефоны</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Vertical</Group>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаТелефоныРасширеннаяПодсказка" id="345"/>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<CheckBoxField name="исСогласиеНаСМС" id="386">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Согласен на получение СМС</v8:content>
+										</v8:item>
+									</Title>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<CheckBoxType>Auto</CheckBoxType>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<ContextMenu name="исСогласиеНаСМСКонтекстноеМеню" id="404"/>
+									<ExtendedTooltip name="исСогласиеНаСМСРасширеннаяПодсказка" id="405"/>
+								</CheckBoxField>
+								<CheckBoxField name="СогласенНаWhatsApp" id="357">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Согласен на получение сообщений в WhatsApp</v8:content>
+										</v8:item>
+									</Title>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<CheckBoxType>Auto</CheckBoxType>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<ContextMenu name="СогласенНаWhatsAppКонтекстноеМеню" id="358"/>
+									<ExtendedTooltip name="СогласенНаWhatsAppРасширеннаяПодсказка" id="359"/>
+								</CheckBoxField>
+								<CheckBoxField name="РазрешенаОтправкаEmail" id="363">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Согласен на получение сообщений на Email</v8:content>
+										</v8:item>
+									</Title>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<CheckBoxType>Auto</CheckBoxType>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<ContextMenu name="РазрешенаОтправкаEmailКонтекстноеМеню" id="364"/>
+									<ExtendedTooltip name="РазрешенаОтправкаEmailРасширеннаяПодсказка" id="365"/>
+								</CheckBoxField>
+								<CheckBoxField name="СогласенНаЕГИСЗ" id="431">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Согласен на передачу данных в ЕГИСЗ</v8:content>
+										</v8:item>
+									</Title>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="СогласенНаЕГИСЗКонтекстноеМеню" id="372"/>
+									<ExtendedTooltip name="СогласенНаЕГИСЗРасширеннаяПодсказка" id="373"/>
+								</CheckBoxField>
+								<UsualGroup name="ГруппаКонтактыАдрес" id="133">
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа номер карты</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаКонтактыАдресРасширеннаяПодсказка" id="134"/>
+									<ChildItems>
+										<LabelDecoration name="нАдрес" id="135">
+											<Width>20</Width>
+											<TextColor>style:НовыйЦветТекста</TextColor>
+											<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Адрес</v8:content>
+												</v8:item>
+											</Title>
+											<BorderColor>style:НовыйЦветРамки</BorderColor>
+											<ContextMenu name="нАдресКонтекстноеМеню" id="136"/>
+											<ExtendedTooltip name="нАдресРасширеннаяПодсказка" id="137"/>
+										</LabelDecoration>
+										<InputField name="Адрес" id="138">
+											<DataPath>Объект.Адрес</DataPath>
+											<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+											<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+											<TitleLocation>None</TitleLocation>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<AutoMaxHeight>false</AutoMaxHeight>
+											<MaxHeight>3</MaxHeight>
+											<MultiLine>false</MultiLine>
+											<EditTextUpdate>OnValueChange</EditTextUpdate>
+											<TextColor>style:НовыйЦветТекста</TextColor>
+											<BorderColor>style:НовыйЦветРамки</BorderColor>
+											<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+											<ContextMenu name="АдресКонтекстноеМеню" id="139"/>
+											<ExtendedTooltip name="АдресРасширеннаяПодсказка" id="140"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаКонтактыАдресРегистрации" id="376">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа контакты адрес регистрации</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа номер карты</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаКонтактыАдресРегистрацииРасширеннаяПодсказка" id="406"/>
+									<ChildItems>
+										<LabelDecoration name="нАдресРегистрации" id="389">
+											<Width>20</Width>
+											<TextColor>style:НовыйЦветТекста</TextColor>
+											<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Адрес регистрации</v8:content>
+												</v8:item>
+											</Title>
+											<BorderColor>style:НовыйЦветРамки</BorderColor>
+											<ContextMenu name="нАдресРегистрацииКонтекстноеМеню" id="407"/>
+											<ExtendedTooltip name="нАдресРегистрацииРасширеннаяПодсказка" id="408"/>
+										</LabelDecoration>
+										<InputField name="АдресРегистрации" id="325">
+											<DataPath>Объект.АдресРегистрации</DataPath>
+											<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+											<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+											<TitleLocation>None</TitleLocation>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<AutoMaxHeight>false</AutoMaxHeight>
+											<MaxHeight>3</MaxHeight>
+											<MultiLine>false</MultiLine>
+											<EditTextUpdate>OnValueChange</EditTextUpdate>
+											<TextColor>style:НовыйЦветТекста</TextColor>
+											<BorderColor>style:НовыйЦветРамки</BorderColor>
+											<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+											<ContextMenu name="АдресРегистрацииКонтекстноеМеню" id="326"/>
+											<ExtendedTooltip name="АдресРегистрацииРасширеннаяПодсказка" id="327"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаКонтактыЕмаил" id="178">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа контакты емаил</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа контакты емаил</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаКонтактыЕмаилРасширеннаяПодсказка" id="179"/>
+									<ChildItems>
+										<LabelDecoration name="нЭлАдрес" id="180">
+											<Width>20</Width>
+											<TextColor>style:НовыйЦветТекста</TextColor>
+											<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>E-mail</v8:content>
+												</v8:item>
+											</Title>
+											<BorderColor>style:НовыйЦветРамки</BorderColor>
+											<ContextMenu name="нЭлАдресКонтекстноеМеню" id="181"/>
+											<ExtendedTooltip name="нЭлАдресРасширеннаяПодсказка" id="182"/>
+										</LabelDecoration>
+										<InputField name="EMail" id="183">
+											<DataPath>Объект.EMail</DataPath>
+											<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+											<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+											<TitleLocation>None</TitleLocation>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>20</MaxWidth>
+											<TextColor>style:НовыйЦветТекста</TextColor>
+											<BorderColor>style:НовыйЦветРамки</BorderColor>
+											<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+											<ContextMenu name="EMailКонтекстноеМеню" id="184"/>
+											<ExtendedTooltip name="EMailРасширеннаяПодсказка" id="185"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаПаспорт" id="103">
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа паспорт</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа контакты</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПаспортРасширеннаяПодсказка" id="104"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаПоляПаспортов" id="115">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Паспорт</v8:content>
+								</v8:item>
+							</Title>
+							<TitleTextColor>style:ЦветТекстаОсновной</TitleTextColor>
+							<TitleFont ref="style:ШрифтТекстаВыд" height="14" bold="true" italic="false" underline="true" strikeout="false" kind="StyleItem"/>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа поля контактов</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Collapsible</Behavior>
+							<CollapsedRepresentationTitle>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Паспорт</v8:content>
+								</v8:item>
+							</CollapsedRepresentationTitle>
+							<Collapsed>true</Collapsed>
+							<ControlRepresentation>Picture</ControlRepresentation>
+							<ExtendedTooltip name="ГруппаПоляПаспортовРасширеннаяПодсказка" id="116"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаПаспортСерия" id="141">
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа номер карты</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПаспортСерияРасширеннаяПодсказка" id="142"/>
+									<ChildItems>
+										<LabelDecoration name="нПаспортСерия" id="143">
+											<Width>20</Width>
+											<TextColor>style:ЦветТекстаОсновной</TextColor>
+											<Font ref="style:ШрифтТекстаОбыч" height="12" bold="true" kind="StyleItem"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Серия/Номер</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="нПаспортСерияКонтекстноеМеню" id="144"/>
+											<ExtendedTooltip name="нПаспортСерияРасширеннаяПодсказка" id="145"/>
+										</LabelDecoration>
+										<InputField name="СерияПаспорта" id="146">
+											<DataPath>Объект.СерияПаспорта</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<HorizontalStretch>true</HorizontalStretch>
+											<TextColor>style:ЦветТекстаОсновной</TextColor>
+											<Font ref="style:ШрифтТекстаОбыч" height="12" kind="StyleItem"/>
+											<InputHint>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>серия</v8:content>
+												</v8:item>
+											</InputHint>
+											<ContextMenu name="СерияПаспортаКонтекстноеМеню" id="147"/>
+											<ExtendedTooltip name="СерияПаспортаРасширеннаяПодсказка" id="148"/>
+										</InputField>
+										<InputField name="НомерПаспорта" id="122">
+											<DataPath>Объект.НомерПаспорта</DataPath>
+											<TitleTextColor>style:ЦветТекстаОсновной</TitleTextColor>
+											<TitleFont ref="style:ШрифтТекстаВыд" height="14" kind="StyleItem"/>
+											<TitleLocation>None</TitleLocation>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<HorizontalStretch>true</HorizontalStretch>
+											<TextColor>style:ЦветТекстаОсновной</TextColor>
+											<Font ref="style:ШрифтТекстаОбыч" height="12" kind="StyleItem"/>
+											<InputHint>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>номер</v8:content>
+												</v8:item>
+											</InputHint>
+											<ContextMenu name="НомерПаспортаКонтекстноеМеню" id="123"/>
+											<ExtendedTooltip name="НомерПаспортаРасширеннаяПодсказка" id="124"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаДатаВыдачиПаспорта" id="160">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа дата выдачи паспорта</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа номер карты</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаДатаВыдачиПаспортаРасширеннаяПодсказка" id="161"/>
+									<ChildItems>
+										<LabelDecoration name="нДатаВыдачиПаспорта" id="162">
+											<Width>20</Width>
+											<TextColor>style:ЦветТекстаОсновной</TextColor>
+											<Font ref="style:ШрифтТекстаОбыч" height="12" bold="true" kind="StyleItem"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Дата выдачи</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="нДатаВыдачиПаспортаКонтекстноеМеню" id="163"/>
+											<ExtendedTooltip name="нДатаВыдачиПаспортаРасширеннаяПодсказка" id="164"/>
+										</LabelDecoration>
+										<InputField name="ДатаВыдачиПаспорта" id="165">
+											<DataPath>Объект.ДатаВыдачиПаспорта</DataPath>
+											<TitleTextColor>style:ЦветТекстаОсновной</TitleTextColor>
+											<TitleFont ref="style:ШрифтТекстаВыд" height="14" kind="StyleItem"/>
+											<TitleLocation>None</TitleLocation>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<DropListButton>false</DropListButton>
+											<ChoiceButton>true</ChoiceButton>
+											<TextColor>style:ЦветТекстаОсновной</TextColor>
+											<Font ref="style:ШрифтТекстаОбыч" height="12" kind="StyleItem"/>
+											<ContextMenu name="ДатаВыдачиПаспортаКонтекстноеМеню" id="166"/>
+											<ExtendedTooltip name="ДатаВыдачиПаспортаРасширеннаяПодсказка" id="167"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаПаспортКодПодразделения" id="168">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа код подразделения выдачи</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа номер карты</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПаспортКодПодразделенияРасширеннаяПодсказка" id="169"/>
+									<ChildItems>
+										<LabelDecoration name="нКодПодразделенияПаспорт1" id="170">
+											<Width>20</Width>
+											<TextColor>style:ЦветТекстаОсновной</TextColor>
+											<Font ref="style:ШрифтТекстаОбыч" height="12" bold="true" kind="StyleItem"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Код подразделения</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="нКодПодразделенияПаспорт1КонтекстноеМеню" id="171"/>
+											<ExtendedTooltip name="нКодПодразделенияПаспорт1РасширеннаяПодсказка" id="172"/>
+										</LabelDecoration>
+										<InputField name="КодПодразделения" id="173">
+											<DataPath>Объект.КодПодразделения</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<AutoMaxHeight>false</AutoMaxHeight>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Mask>999-999</Mask>
+											<TextColor>style:ЦветТекстаОсновной</TextColor>
+											<Font ref="style:ШрифтТекстаОбыч" height="12" kind="StyleItem"/>
+											<InputHint>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>код подразделения</v8:content>
+												</v8:item>
+											</InputHint>
+											<ContextMenu name="КодПодразделенияКонтекстноеМеню" id="174"/>
+											<ExtendedTooltip name="КодПодразделенияРасширеннаяПодсказка" id="175"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаПаспортКемВыдан" id="152">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа паспорт кем выдан</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа номер карты</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПаспортКемВыданРасширеннаяПодсказка" id="153"/>
+									<ChildItems>
+										<LabelDecoration name="нКемВыданПаспорт" id="154">
+											<Width>20</Width>
+											<TextColor>style:ЦветТекстаОсновной</TextColor>
+											<Font ref="style:ШрифтТекстаОбыч" height="12" bold="true" kind="StyleItem"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Выдан</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="нКемВыданПаспортКонтекстноеМеню" id="155"/>
+											<ExtendedTooltip name="нКемВыданПаспортРасширеннаяПодсказка" id="156"/>
+										</LabelDecoration>
+										<InputField name="КемВыданПаспорт" id="157">
+											<DataPath>Объект.КемВыданПаспорт</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<Height>3</Height>
+											<AutoMaxHeight>false</AutoMaxHeight>
+											<MaxHeight>3</MaxHeight>
+											<HorizontalStretch>true</HorizontalStretch>
+											<MultiLine>true</MultiLine>
+											<DropListButton>true</DropListButton>
+											<ChoiceButton>false</ChoiceButton>
+											<ClearButton>false</ClearButton>
+											<OpenButton>false</OpenButton>
+											<CreateButton>false</CreateButton>
+											<ListChoiceMode>true</ListChoiceMode>
+											<TextColor>style:ЦветТекстаОсновной</TextColor>
+											<Font ref="style:ШрифтТекстаОбыч" height="12" kind="StyleItem"/>
+											<InputHint>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>кем выдан</v8:content>
+												</v8:item>
+											</InputHint>
+											<ContextMenu name="КемВыданПаспортКонтекстноеМеню" id="158"/>
+											<ExtendedTooltip name="КемВыданПаспортРасширеннаяПодсказка" id="159"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаДокументУЛ" id="374">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа Документ, удостоверяющий личность</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа Документ, удостоверяющий личность</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаДокументУЛРасширеннаяПодсказка" id="401"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаПоляДокументУЛ" id="378">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Документ, удостоверяющий личность</v8:content>
+								</v8:item>
+							</Title>
+							<TitleTextColor>style:НовыйЦветДействия</TitleTextColor>
+							<TitleFont ref="style:НовыйШрифтАкцента" kind="StyleItem"/>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа Документ, удостоверяющий личность</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Behavior>Collapsible</Behavior>
+							<CollapsedRepresentationTitle>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Документ, удостоверяющий личность</v8:content>
+								</v8:item>
+							</CollapsedRepresentationTitle>
+							<Collapsed>true</Collapsed>
+							<ControlRepresentation>Picture</ControlRepresentation>
+							<ExtendedTooltip name="ГруппаПоляДокументУЛРасширеннаяПодсказка" id="409"/>
+							<ChildItems>
+								<LabelDecoration name="нДокументУЛ" id="392">
+									<Width>20</Width>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Документ</v8:content>
+										</v8:item>
+									</Title>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<ContextMenu name="нДокументУЛКонтекстноеМеню" id="410"/>
+									<ExtendedTooltip name="нДокументУЛРасширеннаяПодсказка" id="411"/>
+								</LabelDecoration>
+								<InputField name="ДокументУЛ" id="383">
+									<DataPath>Объект.ДокументУдостоверяющийЛичность</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TitleLocation>None</TitleLocation>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<AutoMaxHeight>false</AutoMaxHeight>
+									<HorizontalStretch>true</HorizontalStretch>
+									<DropListButton>false</DropListButton>
+									<ChoiceButton>true</ChoiceButton>
+									<ChoiceButtonRepresentation>ShowInInputField</ChoiceButtonRepresentation>
+									<ClearButton>true</ClearButton>
+									<SpinButton>false</SpinButton>
+									<OpenButton>false</OpenButton>
+									<CreateButton>false</CreateButton>
+									<ChooseType>false</ChooseType>
+									<TextEdit>false</TextEdit>
+									<ChoiceParameterLinks>
+										<xr:Link>
+											<xr:Name>Отбор.Владелец</xr:Name>
+											<xr:DataPath xsi:type="xs:string">1</xr:DataPath>
+											<xr:ValueChange>DontChange</xr:ValueChange>
+										</xr:Link>
+									</ChoiceParameterLinks>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ДокументУЛКонтекстноеМеню" id="412"/>
+									<ExtendedTooltip name="ДокументУЛРасширеннаяПодсказка" id="413"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаБонусы" id="191">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа бонусы</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа бонусы</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаБонусыРасширеннаяПодсказка" id="192"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаПоляБонусы" id="204">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Бонусы</v8:content>
+								</v8:item>
+							</Title>
+							<TitleTextColor>style:НовыйЦветДействия</TitleTextColor>
+							<TitleFont ref="style:НовыйШрифтАкцента" kind="StyleItem"/>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа поля бонусы</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Behavior>Collapsible</Behavior>
+							<CollapsedRepresentationTitle>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Бонусы</v8:content>
+								</v8:item>
+							</CollapsedRepresentationTitle>
+							<Collapsed>true</Collapsed>
+							<ControlRepresentation>Picture</ControlRepresentation>
+							<Representation>None</Representation>
+							<ExtendedTooltip name="ГруппаПоляБонусыРасширеннаяПодсказка" id="205"/>
+							<ChildItems>
+								<LabelDecoration name="нПроцентБонусов" id="201">
+									<Width>20</Width>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Процент</v8:content>
+										</v8:item>
+									</Title>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<ContextMenu name="нПроцентБонусовКонтекстноеМеню" id="202"/>
+									<ExtendedTooltip name="нПроцентБонусовРасширеннаяПодсказка" id="203"/>
+								</LabelDecoration>
+								<InputField name="ПроцентБонусов" id="206">
+									<DataPath>Объект.ПроцентБонусов</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TitleLocation>None</TitleLocation>
+									<Width>4</Width>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<MaxWidth>20</MaxWidth>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ПроцентБонусовКонтекстноеМеню" id="207"/>
+									<ExtendedTooltip name="ПроцентБонусовРасширеннаяПодсказка" id="208"/>
+								</InputField>
+								<InputField name="КоличествоБонусов" id="420">
+									<DataPath>Объект.КоличествоБонусов</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Количество бонусов ЛМ</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="КоличествоБонусовКонтекстноеМеню" id="421"/>
+									<ExtendedTooltip name="КоличествоБонусовРасширеннаяПодсказка" id="422"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаДопИнформация" id="209">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа бонусы</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа бонусы</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаДопИнформацияРасширеннаяПодсказка" id="210"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаПоляДопИнформация" id="219">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Дополнительная информация</v8:content>
+								</v8:item>
+							</Title>
+							<TitleTextColor>style:НовыйЦветДействия</TitleTextColor>
+							<TitleFont ref="style:НовыйШрифтАкцента" kind="StyleItem"/>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа поля бонусы</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Collapsible</Behavior>
+							<CollapsedRepresentationTitle>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Дополнительная информация</v8:content>
+								</v8:item>
+							</CollapsedRepresentationTitle>
+							<Collapsed>true</Collapsed>
+							<ControlRepresentation>Picture</ControlRepresentation>
+							<Representation>None</Representation>
+							<ExtendedTooltip name="ГруппаПоляДопИнформацияРасширеннаяПодсказка" id="220"/>
+							<ChildItems>
+								<InputField name="Гражданство" id="377">
+									<DataPath>Объект.Гражданство</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TitleLocation>Left</TitleLocation>
+									<HorizontalStretch>true</HorizontalStretch>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ГражданствоКонтекстноеМеню" id="432"/>
+									<ExtendedTooltip name="ГражданствоРасширеннаяПодсказка" id="379"/>
+								</InputField>
+								<UsualGroup name="Группа1" id="269">
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="270"/>
+									<ChildItems>
+										<InputField name="Местность" id="221">
+											<DataPath>Объект.Местность</DataPath>
+											<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+											<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+											<ListChoiceMode>true</ListChoiceMode>
+											<ChoiceList>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation/>
+														<Value xsi:type="xs:string"/>
+													</xr:Value>
+												</xr:Item>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>городская - 1</v8:content>
+															</v8:item>
+														</Presentation>
+														<Value xsi:type="xs:string">городская - 1</Value>
+													</xr:Value>
+												</xr:Item>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>сельская - 2</v8:content>
+															</v8:item>
+														</Presentation>
+														<Value xsi:type="xs:string">сельская - 2</Value>
+													</xr:Value>
+												</xr:Item>
+											</ChoiceList>
+											<TextColor>style:НовыйЦветТекста</TextColor>
+											<BorderColor>style:НовыйЦветРамки</BorderColor>
+											<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+											<ContextMenu name="МестностьКонтекстноеМеню" id="222"/>
+											<ExtendedTooltip name="МестностьРасширеннаяПодсказка" id="223"/>
+										</InputField>
+										<InputField name="КодКатегорииЛьгот" id="233">
+											<DataPath>Объект.КодКатегорииЛьгот</DataPath>
+											<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+											<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+											<Width>5</Width>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<HorizontalStretch>false</HorizontalStretch>
+											<TextColor>style:НовыйЦветТекста</TextColor>
+											<BorderColor>style:НовыйЦветРамки</BorderColor>
+											<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+											<ContextMenu name="КодКатегорииЛьготКонтекстноеМеню" id="234"/>
+											<ExtendedTooltip name="КодКатегорииЛьготРасширеннаяПодсказка" id="235"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="Группа2" id="271">
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="272"/>
+									<ChildItems>
+										<InputField name="ПолисОМССерия" id="227">
+											<DataPath>Объект.ПолисОМССерия</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Полис ОМС серия</v8:content>
+												</v8:item>
+											</Title>
+											<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+											<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+											<Width>8</Width>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<HorizontalStretch>false</HorizontalStretch>
+											<TextColor>style:НовыйЦветТекста</TextColor>
+											<BorderColor>style:НовыйЦветРамки</BorderColor>
+											<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+											<ContextMenu name="ПолисОМССерияКонтекстноеМеню" id="228"/>
+											<ExtendedTooltip name="ПолисОМССерияРасширеннаяПодсказка" id="229"/>
+										</InputField>
+										<InputField name="ПолисОМСНомер" id="224">
+											<DataPath>Объект.ПолисОМСНомер</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>номер</v8:content>
+												</v8:item>
+											</Title>
+											<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+											<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+											<Width>20</Width>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<HorizontalStretch>false</HorizontalStretch>
+											<TextColor>style:НовыйЦветТекста</TextColor>
+											<BorderColor>style:НовыйЦветРамки</BorderColor>
+											<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+											<ContextMenu name="ПолисОМСНомерКонтекстноеМеню" id="225"/>
+											<ExtendedTooltip name="ПолисОМСНомерРасширеннаяПодсказка" id="226"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<InputField name="ПолисСтраховая" id="230">
+									<DataPath>Объект.ПолисСтраховая</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Страховая компания</v8:content>
+										</v8:item>
+									</Title>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ПолисСтраховаяКонтекстноеМеню" id="231"/>
+									<ExtendedTooltip name="ПолисСтраховаяРасширеннаяПодсказка" id="232"/>
+								</InputField>
+								<InputField name="СНИЛС" id="395">
+									<DataPath>Объект.СНИЛС</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TitleLocation>Left</TitleLocation>
+									<HorizontalStretch>true</HorizontalStretch>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="СНИЛСКонтекстноеМеню" id="414"/>
+									<ExtendedTooltip name="СНИЛСРасширеннаяПодсказка" id="415"/>
+								</InputField>
+								<InputField name="ИНН" id="283">
+									<DataPath>Объект.ИНН</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TitleLocation>Left</TitleLocation>
+									<HorizontalStretch>true</HorizontalStretch>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ИННКонтекстноеМеню" id="284"/>
+									<ExtendedTooltip name="ИННРасширеннаяПодсказка" id="285"/>
+								</InputField>
+								<InputField name="СемейноеПоложение" id="236">
+									<DataPath>Объект.СемейноеПоложение</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ListChoiceMode>true</ListChoiceMode>
+									<ChoiceList>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation/>
+												<Value xsi:type="xs:string"/>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>состоит в зарегистрированном браке – 1</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">состоит в зарегистрированном браке – 1</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>не состоит в браке – 2</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">не состоит в браке – 2</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>неизвестно – 3</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">неизвестно – 3</Value>
+											</xr:Value>
+										</xr:Item>
+									</ChoiceList>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="СемейноеПоложениеКонтекстноеМеню" id="237"/>
+									<ExtendedTooltip name="СемейноеПоложениеРасширеннаяПодсказка" id="238"/>
+								</InputField>
+								<InputField name="Образование" id="239">
+									<DataPath>Объект.Образование</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ListChoiceMode>true</ListChoiceMode>
+									<ChoiceList>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation/>
+												<Value xsi:type="xs:string"/>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>неизвестно – 7</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">неизвестно – 7</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>профессиональное: высшее – 6</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">профессиональное: высшее – 6</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>профессиональное: среднее – 5</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">профессиональное: среднее – 5</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>общее: среднее – 4</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">общее: среднее – 4</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>общее: основное – 3</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">общее: основное – 3</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>общее: начальное – 2</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">общее: начальное – 2</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>общее: дошкольное – 1</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">общее: дошкольное – 1</Value>
+											</xr:Value>
+										</xr:Item>
+									</ChoiceList>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ОбразованиеКонтекстноеМеню" id="240"/>
+									<ExtendedTooltip name="ОбразованиеРасширеннаяПодсказка" id="241"/>
+								</InputField>
+								<InputField name="Занятость" id="242">
+									<DataPath>Объект.Занятость</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ListChoiceMode>true</ListChoiceMode>
+									<ChoiceList>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation/>
+												<Value xsi:type="xs:string"/>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>работает – 1</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">работает – 1</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>проходит военную службу и приравненную к ней службу – 2</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">проходит военную службу и приравненную к ней службу – 2</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>пенсионер(ка) – 3</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">пенсионер(ка) – 3</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>студент(ка) – 4</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">студент(ка) – 4</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>не работает – 5</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">не работает – 5</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>прочие – 6</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">прочие – 6</Value>
+											</xr:Value>
+										</xr:Item>
+									</ChoiceList>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ЗанятостьКонтекстноеМеню" id="243"/>
+									<ExtendedTooltip name="ЗанятостьРасширеннаяПодсказка" id="244"/>
+								</InputField>
+								<InputField name="ДляДетей" id="426">
+									<DataPath>Объект.ДляДетей</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Заполняется для детей</v8:content>
+										</v8:item>
+									</Title>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ListChoiceMode>true</ListChoiceMode>
+									<ChoiceList>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation/>
+												<Value xsi:type="xs:string"/>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>дошкольник, орагнизован – 7</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">дошкольник, орагнизован – 7</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>дошкольник, не организован – 8</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">дошкольник, не организован – 8</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>школьник – 9</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">школьник – 9</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>ребенок-сирота – 10</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">ребенок-сирота – 10</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>без попечения родителей – 11</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">без попечения родителей – 11</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>проживающий в организации для детей-сирот – 12</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">проживающий в организации для детей-сирот – 12</Value>
+											</xr:Value>
+										</xr:Item>
+									</ChoiceList>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ДляДетейКонтекстноеМеню" id="381"/>
+									<ExtendedTooltip name="ДляДетейРасширеннаяПодсказка" id="382"/>
+								</InputField>
+								<InputField name="ИнвалидностьУдалить" id="427">
+									<ReadOnly>true</ReadOnly>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Инвалидность (не использается, будет удалено)</v8:content>
+										</v8:item>
+									</Title>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ИнвалидностьУдалитьКонтекстноеМеню" id="433"/>
+									<ExtendedTooltip name="ИнвалидностьУдалитьРасширеннаяПодсказка" id="434"/>
+								</InputField>
+								<InputField name="Инвалидность" id="245">
+									<DataPath>Объект.Инвалидность</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ИнвалидностьКонтекстноеМеню" id="246"/>
+									<ExtendedTooltip name="ИнвалидностьРасширеннаяПодсказка" id="247"/>
+								</InputField>
+								<InputField name="МестоРаботы" id="248">
+									<DataPath>Объект.МестоРаботы</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Место работы/учебы</v8:content>
+										</v8:item>
+									</Title>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="МестоРаботыКонтекстноеМеню" id="249"/>
+									<ExtendedTooltip name="МестоРаботыРасширеннаяПодсказка" id="250"/>
+								</InputField>
+								<InputField name="Профессия" id="292">
+									<DataPath>Объект.Профессия</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ПрофессияКонтекстноеМеню" id="293"/>
+									<ExtendedTooltip name="ПрофессияРасширеннаяПодсказка" id="294"/>
+								</InputField>
+								<InputField name="Должность" id="251">
+									<DataPath>Объект.Должность</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ДолжностьКонтекстноеМеню" id="252"/>
+									<ExtendedTooltip name="ДолжностьРасширеннаяПодсказка" id="253"/>
+								</InputField>
+								<InputField name="ИЭМК_Должность" id="368">
+									<DataPath>Объект.ИЭМК_Должность</DataPath>
+									<Visible>false</Visible>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Должность</v8:content>
+										</v8:item>
+									</Title>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<OpenButton>false</OpenButton>
+									<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ИЭМК_ДолжностьКонтекстноеМеню" id="369"/>
+									<ExtendedTooltip name="ИЭМК_ДолжностьРасширеннаяПодсказка" id="370"/>
+								</InputField>
+								<InputField name="ВредныеРаботы" id="371">
+									<DataPath>Объект.ВредныеРаботы</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ВредныеРаботыКонтекстноеМеню" id="416"/>
+									<ExtendedTooltip name="ВредныеРаботыРасширеннаяПодсказка" id="417"/>
+								</InputField>
+								<InputField name="СтажРаботы" id="398">
+									<DataPath>Объект.СтажРаботы</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="СтажРаботыКонтекстноеМеню" id="418"/>
+									<ExtendedTooltip name="СтажРаботыРасширеннаяПодсказка" id="419"/>
+								</InputField>
+								<InputField name="СтруктурноеПодразделение" id="286">
+									<DataPath>Объект.СтруктурноеПодразделение</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="СтруктурноеПодразделениеКонтекстноеМеню" id="287"/>
+									<ExtendedTooltip name="СтруктурноеПодразделениеРасширеннаяПодсказка" id="288"/>
+								</InputField>
+								<InputField name="ЦехОтделПодразделение" id="289">
+									<DataPath>Объект.ЦехОтделПодразделение</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ЦехОтделПодразделениеКонтекстноеМеню" id="290"/>
+									<ExtendedTooltip name="ЦехОтделПодразделениеРасширеннаяПодсказка" id="291"/>
+								</InputField>
+								<InputField name="ИзменениеМестаРаботы" id="254">
+									<DataPath>Объект.ИзменениеМестаРаботы</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ИзменениеМестаРаботыКонтекстноеМеню" id="255"/>
+									<ExtendedTooltip name="ИзменениеМестаРаботыРасширеннаяПодсказка" id="256"/>
+								</InputField>
+								<InputField name="ИзменениеМестаРегистрации" id="257">
+									<DataPath>Объект.ИзменениеМестаРегистрации</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="ИзменениеМестаРегистрацииКонтекстноеМеню" id="258"/>
+									<ExtendedTooltip name="ИзменениеМестаРегистрацииРасширеннаяПодсказка" id="259"/>
+								</InputField>
+								<UsualGroup name="Группа3" id="273">
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="274"/>
+									<ChildItems>
+										<InputField name="ГруппаКрови" id="260">
+											<DataPath>Объект.ГруппаКрови</DataPath>
+											<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+											<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+											<TextColor>style:НовыйЦветТекста</TextColor>
+											<BorderColor>style:НовыйЦветРамки</BorderColor>
+											<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+											<ContextMenu name="ГруппаКровиКонтекстноеМеню" id="261"/>
+											<ExtendedTooltip name="ГруппаКровиРасширеннаяПодсказка" id="262"/>
+										</InputField>
+										<InputField name="РезусФактор" id="263">
+											<DataPath>Объект.РезусФактор</DataPath>
+											<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+											<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+											<TextColor>style:НовыйЦветТекста</TextColor>
+											<BorderColor>style:НовыйЦветРамки</BorderColor>
+											<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+											<ContextMenu name="РезусФакторКонтекстноеМеню" id="264"/>
+											<ExtendedTooltip name="РезусФакторРасширеннаяПодсказка" id="265"/>
+										</InputField>
+										<InputField name="АнтигенK1" id="423">
+											<DataPath>Объект.АнтигенK1СистемыKell</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Антиген K1 системы Kell</v8:content>
+												</v8:item>
+											</Title>
+											<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+											<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+											<TextColor>style:НовыйЦветТекста</TextColor>
+											<BorderColor>style:НовыйЦветРамки</BorderColor>
+											<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+											<ContextMenu name="АнтигенK1КонтекстноеМеню" id="375"/>
+											<ExtendedTooltip name="АнтигенK1РасширеннаяПодсказка" id="435"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<CheckBoxField name="РадиационномуОблучение" id="430">
+									<DataPath>Объект.ПодвергсяРадиационномуОблучению</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Подвергся радиационному облучению</v8:content>
+										</v8:item>
+									</Title>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<CheckBoxType>Auto</CheckBoxType>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<ContextMenu name="РадиационномуОблучениеКонтекстноеМеню" id="384"/>
+									<ExtendedTooltip name="РадиационномуОблучениеРасширеннаяПодсказка" id="385"/>
+								</CheckBoxField>
+								<InputField name="АллергическиеРеакции" id="266">
+									<DataPath>Объект.АллергическиеРеакции</DataPath>
+									<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<TitleLocation>Left</TitleLocation>
+									<HorizontalStretch>true</HorizontalStretch>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="АллергическиеРеакцииКонтекстноеМеню" id="267"/>
+									<ExtendedTooltip name="АллергическиеРеакцииРасширеннаяПодсказка" id="268"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1000001">
+			<Type>
+				<v8:Type>cfg:CatalogObject.Пациенты</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<BaseForm version="2.20">
+		<Title>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Редактирование пациента</v8:content>
+			</v8:item>
+		</Title>
+		<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+		<AutoTitle>false</AutoTitle>
+		<AutoURL>false</AutoURL>
+		<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+		<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+			<Autofill>false</Autofill>
+		</AutoCommandBar>
+		<ChildItems>
+			<UsualGroup name="ГруппаФон" id="1">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа фон</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа фон</v8:content>
+					</v8:item>
+				</ToolTip>
+				<HorizontalStretch>true</HorizontalStretch>
+				<VerticalStretch>true</VerticalStretch>
+				<Group>Vertical</Group>
+				<ShowTitle>false</ShowTitle>
+				<ExtendedTooltip name="ГруппаФонРасширеннаяПодсказка" id="2"/>
+				<ChildItems>
+					<UsualGroup name="ГруппаПанельКнопок" id="84">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа панель кнопок</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа панель кнопок</v8:content>
+							</v8:item>
+						</ToolTip>
+						<Height>3</Height>
+						<HorizontalStretch>true</HorizontalStretch>
+						<VerticalStretch>false</VerticalStretch>
+						<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+						<HorizontalAlign>Left</HorizontalAlign>
+						<ShowTitle>false</ShowTitle>
+						<ExtendedTooltip name="ГруппаПанельКнопокРасширеннаяПодсказка" id="85"/>
+						<ChildItems>
+							<Button name="КнопкаСохранить" id="89">
+								<Type>UsualButton</Type>
+								<Representation>Text</Representation>
+								<CommandName>0</CommandName>
+								<TextColor>#FFFFFF</TextColor>
+								<BackColor>style:НовыйЦветПодтверждения</BackColor>
+								<BorderColor>style:НовыйЦветПодтверждения</BorderColor>
+								<Font ref="style:НовыйШрифтАкцента" kind="StyleItem"/>
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Сохранить</v8:content>
+									</v8:item>
+								</Title>
+								<ExtendedTooltip name="КнопкаСохранитьРасширеннаяПодсказка" id="90"/>
+							</Button>
+							<Button name="КнопкаОтменить" id="91">
+								<Type>UsualButton</Type>
+								<CommandName>0</CommandName>
+								<TextColor>style:НовыйЦветТекста</TextColor>
+								<BackColor>#FFFFFF</BackColor>
+								<BorderColor>style:FormBackColor</BorderColor>
+								<Font ref="style:НовыйШрифтАкцента" kind="StyleItem"/>
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Отменить</v8:content>
+									</v8:item>
+								</Title>
+								<ShapeRepresentation>Always</ShapeRepresentation>
+								<ExtendedTooltip name="КнопкаОтменитьРасширеннаяПодсказка" id="92"/>
+							</Button>
+						</ChildItems>
+					</UsualGroup>
+					<UsualGroup name="ГруппаОсновныеДанные" id="6">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа основные данные</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа основные данные</v8:content>
+							</v8:item>
+						</ToolTip>
+						<Group>Vertical</Group>
+						<ShowTitle>false</ShowTitle>
+						<ThroughAlign>Use</ThroughAlign>
+						<ExtendedTooltip name="ГруппаОсновныеДанныеРасширеннаяПодсказка" id="7"/>
+						<ChildItems>
+							<UsualGroup name="ГруппаНомерКарты" id="26">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа номер карты</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа номер карты</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Group>Horizontal</Group>
+								<Representation>None</Representation>
+								<ShowTitle>false</ShowTitle>
+								<ExtendedTooltip name="ГруппаНомерКартыРасширеннаяПодсказка" id="27"/>
+								<ChildItems>
+									<LabelDecoration name="нНомерКарты" id="81">
+										<Width>20</Width>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Номер карты</v8:content>
+											</v8:item>
+										</Title>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<ContextMenu name="нНомерКартыКонтекстноеМеню" id="82"/>
+										<ExtendedTooltip name="нНомерКартыРасширеннаяПодсказка" id="83"/>
+									</LabelDecoration>
+									<InputField name="НомерКарты" id="8">
+										<DataPath>Объект.НомерКарты</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TitleLocation>None</TitleLocation>
+										<AutoMaxWidth>false</AutoMaxWidth>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="НомерКартыКонтекстноеМеню" id="9"/>
+										<ExtendedTooltip name="НомерКартыРасширеннаяПодсказка" id="10"/>
+									</InputField>
+									<InputField name="ДатаДоговора" id="305">
+										<DataPath>Объект.ДатаДоговора</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TextEdit>false</TextEdit>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ДатаДоговораКонтекстноеМеню" id="306"/>
+										<ExtendedTooltip name="ДатаДоговораРасширеннаяПодсказка" id="307"/>
+									</InputField>
+								</ChildItems>
+							</UsualGroup>
+							<UsualGroup name="ГруппаФамилия" id="43">
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа номер карты</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Group>Horizontal</Group>
+								<Representation>None</Representation>
+								<ShowTitle>false</ShowTitle>
+								<ExtendedTooltip name="ГруппаФамилияРасширеннаяПодсказка" id="44"/>
+								<ChildItems>
+									<LabelDecoration name="нФамилия" id="78">
+										<Width>20</Width>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Фамилия</v8:content>
+											</v8:item>
+										</Title>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<ContextMenu name="нФамилияКонтекстноеМеню" id="79"/>
+										<ExtendedTooltip name="нФамилияРасширеннаяПодсказка" id="80"/>
+									</LabelDecoration>
+									<InputField name="Фамилия" id="11">
+										<DataPath>Объект.Фамилия</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TitleLocation>None</TitleLocation>
+										<AutoMaxWidth>false</AutoMaxWidth>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ФамилияКонтекстноеМеню" id="12"/>
+										<ExtendedTooltip name="ФамилияРасширеннаяПодсказка" id="13"/>
+									</InputField>
+								</ChildItems>
+							</UsualGroup>
+							<UsualGroup name="ГруппаИмя" id="53">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа имя</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа номер карты</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Group>Horizontal</Group>
+								<Representation>None</Representation>
+								<ShowTitle>false</ShowTitle>
+								<ExtendedTooltip name="ГруппаИмяРасширеннаяПодсказка" id="54"/>
+								<ChildItems>
+									<LabelDecoration name="нИмя" id="55">
+										<Width>20</Width>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Имя</v8:content>
+											</v8:item>
+										</Title>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<ContextMenu name="нИмяКонтекстноеМеню" id="56"/>
+										<ExtendedTooltip name="нИмяРасширеннаяПодсказка" id="57"/>
+									</LabelDecoration>
+									<InputField name="Имя" id="14">
+										<DataPath>Объект.Имя</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TitleLocation>None</TitleLocation>
+										<AutoMaxWidth>false</AutoMaxWidth>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ИмяКонтекстноеМеню" id="15"/>
+										<ExtendedTooltip name="ИмяРасширеннаяПодсказка" id="16"/>
+									</InputField>
+								</ChildItems>
+							</UsualGroup>
+							<UsualGroup name="ГруппаОтчество" id="48">
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа номер карты</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Group>Horizontal</Group>
+								<Representation>None</Representation>
+								<ShowTitle>false</ShowTitle>
+								<ExtendedTooltip name="ГруппаОтчествоРасширеннаяПодсказка" id="49"/>
+								<ChildItems>
+									<LabelDecoration name="нОтчество" id="50">
+										<Width>20</Width>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Отчество</v8:content>
+											</v8:item>
+										</Title>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<ContextMenu name="нОтчествоКонтекстноеМеню" id="51"/>
+										<ExtendedTooltip name="нОтчествоРасширеннаяПодсказка" id="52"/>
+									</LabelDecoration>
+									<InputField name="Отчество" id="17">
+										<DataPath>Объект.Отчество</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TitleLocation>None</TitleLocation>
+										<AutoMaxWidth>false</AutoMaxWidth>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ОтчествоКонтекстноеМеню" id="18"/>
+										<ExtendedTooltip name="ОтчествоРасширеннаяПодсказка" id="19"/>
+									</InputField>
+								</ChildItems>
+							</UsualGroup>
+							<UsualGroup name="ГруппаДатаРождения" id="58">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа дата рождения</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа номер карты</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Group>Horizontal</Group>
+								<Representation>None</Representation>
+								<ShowTitle>false</ShowTitle>
+								<ExtendedTooltip name="ГруппаДатаРожденияРасширеннаяПодсказка" id="59"/>
+								<ChildItems>
+									<LabelDecoration name="нДатаРождения" id="60">
+										<Width>20</Width>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Дата рождения</v8:content>
+											</v8:item>
+										</Title>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<ContextMenu name="нДатаРожденияКонтекстноеМеню" id="61"/>
+										<ExtendedTooltip name="нДатаРожденияРасширеннаяПодсказка" id="62"/>
+									</LabelDecoration>
+									<InputField name="ДатаРождения" id="20">
+										<DataPath>Объект.ДатаРождения</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TitleLocation>None</TitleLocation>
+										<DropListButton>false</DropListButton>
+										<ChoiceButton>true</ChoiceButton>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ДатаРожденияКонтекстноеМеню" id="21"/>
+										<ExtendedTooltip name="ДатаРожденияРасширеннаяПодсказка" id="22"/>
+									</InputField>
+								</ChildItems>
+							</UsualGroup>
+							<UsualGroup name="ГруппаПол" id="63">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа пол</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа номер карты</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Group>Horizontal</Group>
+								<Representation>None</Representation>
+								<ShowTitle>false</ShowTitle>
+								<ExtendedTooltip name="ГруппаПолРасширеннаяПодсказка" id="64"/>
+								<ChildItems>
+									<LabelDecoration name="нПол" id="65">
+										<Width>20</Width>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Пол</v8:content>
+											</v8:item>
+										</Title>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<ContextMenu name="нПолКонтекстноеМеню" id="66"/>
+										<ExtendedTooltip name="нПолРасширеннаяПодсказка" id="67"/>
+									</LabelDecoration>
+									<RadioButtonField name="Пол" id="3">
+										<DataPath>Объект.Пол</DataPath>
+										<SkipOnInput>true</SkipOnInput>
+										<TitleTextColor>style:ЦветТекстаОсновной</TitleTextColor>
+										<TitleFont ref="style:ШрифтТекстаВыд" height="14" kind="StyleItem"/>
+										<TitleLocation>None</TitleLocation>
+										<RadioButtonType>Auto</RadioButtonType>
+										<ChoiceList>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Мужской</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xr:DesignTimeRef">Enum.Пол.EnumValue.Мужской</Value>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Женский</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xr:DesignTimeRef">Enum.Пол.EnumValue.Женский</Value>
+												</xr:Value>
+											</xr:Item>
+										</ChoiceList>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TextColor>style:ЦветТекстаОсновной</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<ContextMenu name="ПолКонтекстноеМеню" id="4"/>
+										<ExtendedTooltip name="ПолРасширеннаяПодсказка" id="5"/>
+									</RadioButtonField>
+								</ChildItems>
+							</UsualGroup>
+							<UsualGroup name="ГруппаПеревод" id="328">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Ввод перевода</v8:content>
+									</v8:item>
+								</Title>
+								<TitleTextColor>style:ЦветТекстаОсновной</TitleTextColor>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа перевод</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Group>Vertical</Group>
+								<Behavior>Collapsible</Behavior>
+								<CollapsedRepresentationTitle>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Добавить перевод ФИО</v8:content>
+									</v8:item>
+								</CollapsedRepresentationTitle>
+								<Collapsed>true</Collapsed>
+								<ControlRepresentation>Picture</ControlRepresentation>
+								<ExtendedTooltip name="ГруппаПереводРасширеннаяПодсказка" id="329"/>
+								<ChildItems>
+									<InputField name="ПереводФамилия" id="330">
+										<DataPath>Объект.ПереводФамилия</DataPath>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Фамилия (en)</v8:content>
+											</v8:item>
+										</Title>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ПереводФамилияКонтекстноеМеню" id="331"/>
+										<ExtendedTooltip name="ПереводФамилияРасширеннаяПодсказка" id="332"/>
+									</InputField>
+									<InputField name="ПереводИмя" id="333">
+										<DataPath>Объект.ПереводИмя</DataPath>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Имя (en)</v8:content>
+											</v8:item>
+										</Title>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ПереводИмяКонтекстноеМеню" id="334"/>
+										<ExtendedTooltip name="ПереводИмяРасширеннаяПодсказка" id="335"/>
+									</InputField>
+									<InputField name="ПереводОтчество" id="336">
+										<DataPath>Объект.ПереводОтчество</DataPath>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Отчество (en)</v8:content>
+											</v8:item>
+										</Title>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ПереводОтчествоКонтекстноеМеню" id="337"/>
+										<ExtendedTooltip name="ПереводОтчествоРасширеннаяПодсказка" id="338"/>
+									</InputField>
+									<InputField name="ПереводГражданство" id="360">
+										<DataPath>Объект.ПереводГражданство</DataPath>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Гражданство (en)</v8:content>
+											</v8:item>
+										</Title>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ПереводГражданствоКонтекстноеМеню" id="361"/>
+										<ExtendedTooltip name="ПереводГражданствоРасширеннаяПодсказка" id="362"/>
+									</InputField>
+								</ChildItems>
+							</UsualGroup>
+							<UsualGroup name="ГруппаЗаметки" id="68">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа заметки</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа номер карты</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Group>Horizontal</Group>
+								<Representation>None</Representation>
+								<ShowTitle>false</ShowTitle>
+								<ExtendedTooltip name="ГруппаЗаметкиРасширеннаяПодсказка" id="69"/>
+								<ChildItems>
+									<LabelDecoration name="нЗаметки" id="70">
+										<Width>20</Width>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Заметки</v8:content>
+											</v8:item>
+										</Title>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<ContextMenu name="нЗаметкиКонтекстноеМеню" id="71"/>
+										<ExtendedTooltip name="нЗаметкиРасширеннаяПодсказка" id="72"/>
+									</LabelDecoration>
+									<InputField name="Дополнительно" id="23">
+										<DataPath>Объект.Дополнительно</DataPath>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Заметки</v8:content>
+											</v8:item>
+										</Title>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TitleLocation>None</TitleLocation>
+										<AutoMaxWidth>false</AutoMaxWidth>
+										<Height>3</Height>
+										<AutoMaxHeight>false</AutoMaxHeight>
+										<MaxHeight>3</MaxHeight>
+										<MultiLine>true</MultiLine>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ДополнительноКонтекстноеМеню" id="24"/>
+										<ExtendedTooltip name="ДополнительноРасширеннаяПодсказка" id="25"/>
+									</InputField>
+								</ChildItems>
+							</UsualGroup>
+							<UsualGroup name="ГруппаВидПациента" id="275">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа вид пациента</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа номер карты</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Group>Horizontal</Group>
+								<Representation>None</Representation>
+								<ShowTitle>false</ShowTitle>
+								<ExtendedTooltip name="ГруппаВидПациентаРасширеннаяПодсказка" id="276"/>
+								<ChildItems>
+									<LabelDecoration name="нВидПациента" id="277">
+										<Width>20</Width>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Вид пациента</v8:content>
+											</v8:item>
+										</Title>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<ContextMenu name="нВидПациентаКонтекстноеМеню" id="278"/>
+										<ExtendedTooltip name="нВидПациентаРасширеннаяПодсказка" id="279"/>
+									</LabelDecoration>
+									<InputField name="ВидПациента" id="280">
+										<DataPath>Объект.ВидПациента</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TitleLocation>None</TitleLocation>
+										<AutoMaxWidth>false</AutoMaxWidth>
+										<DropListButton>false</DropListButton>
+										<ChoiceButton>true</ChoiceButton>
+										<ChoiceButtonRepresentation>ShowInInputField</ChoiceButtonRepresentation>
+										<OpenButton>false</OpenButton>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ВидПациентаКонтекстноеМеню" id="281"/>
+										<ExtendedTooltip name="ВидПациентаРасширеннаяПодсказка" id="282"/>
+									</InputField>
+								</ChildItems>
+							</UsualGroup>
+						</ChildItems>
+					</UsualGroup>
+					<UsualGroup name="ГруппаКонтакты" id="93">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа контакты</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа контакты</v8:content>
+							</v8:item>
+						</ToolTip>
+						<Group>Vertical</Group>
+						<ShowTitle>false</ShowTitle>
+						<ExtendedTooltip name="ГруппаКонтактыРасширеннаяПодсказка" id="94"/>
+						<ChildItems>
+							<UsualGroup name="ГруппаПоляКонтактов" id="113">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Контакты</v8:content>
+									</v8:item>
+								</Title>
+								<TitleTextColor>style:НовыйЦветДействия</TitleTextColor>
+								<TitleFont ref="style:НовыйШрифтАкцента" kind="StyleItem"/>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа поля контактов</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Group>Vertical</Group>
+								<Behavior>Collapsible</Behavior>
+								<CollapsedRepresentationTitle>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Контакты</v8:content>
+									</v8:item>
+								</CollapsedRepresentationTitle>
+								<ControlRepresentation>Picture</ControlRepresentation>
+								<ExtendedTooltip name="ГруппаПоляКонтактовРасширеннаяПодсказка" id="114"/>
+								<ChildItems>
+									<UsualGroup name="ГруппаКонтактыТелефон" id="125">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа контакты телефон</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа номер карты</v8:content>
+											</v8:item>
+										</ToolTip>
+										<Group>Horizontal</Group>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="ГруппаКонтактыТелефонРасширеннаяПодсказка" id="126"/>
+										<ChildItems>
+											<LabelDecoration name="нКонтактыТелефон" id="127">
+												<Width>20</Width>
+												<TextColor>style:НовыйЦветТекста</TextColor>
+												<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+												<Title formatted="false">
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Телефон</v8:content>
+													</v8:item>
+												</Title>
+												<BorderColor>style:НовыйЦветРамки</BorderColor>
+												<ContextMenu name="нКонтактыТелефонКонтекстноеМеню" id="128"/>
+												<ExtendedTooltip name="нКонтактыТелефонРасширеннаяПодсказка" id="129"/>
+											</LabelDecoration>
+											<InputField name="Телефон" id="149">
+												<DataPath>Объект.Телефон</DataPath>
+												<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+												<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+												<TitleLocation>None</TitleLocation>
+												<AutoMaxWidth>false</AutoMaxWidth>
+												<MaxWidth>12</MaxWidth>
+												<Mask>+7(999)999-99-99</Mask>
+												<TextColor>style:НовыйЦветТекста</TextColor>
+												<BorderColor>style:НовыйЦветРамки</BorderColor>
+												<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+												<ContextMenu name="ТелефонКонтекстноеМеню" id="150"/>
+												<ExtendedTooltip name="ТелефонРасширеннаяПодсказка" id="151"/>
+											</InputField>
+											<Button name="РаспечататьПароль" id="366">
+												<Type>UsualButton</Type>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<TextColor>style:НовыйЦветТекстаСветлый</TextColor>
+												<BackColor>style:НовыйЦветДействия</BackColor>
+												<BorderColor>style:НовыйЦветДействия</BorderColor>
+												<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+												<Picture>
+													<xr:Ref>StdPicture.Print</xr:Ref>
+													<xr:LoadTransparent>true</xr:LoadTransparent>
+												</Picture>
+												<Shape>Oval</Shape>
+												<ExtendedTooltip name="РаспечататьПарольРасширеннаяПодсказка" id="367"/>
+											</Button>
+											<Button name="Позвонить" id="176">
+												<Type>UsualButton</Type>
+												<TitleHeight>1</TitleHeight>
+												<Representation>Picture</Representation>
+												<MaxWidth>1</MaxWidth>
+												<MaxHeight>1</MaxHeight>
+												<CommandName>0</CommandName>
+												<ShapeRepresentation>None</ShapeRepresentation>
+												<ExtendedTooltip name="ПозвонитьРасширеннаяПодсказка" id="177"/>
+											</Button>
+											<LabelDecoration name="нПароль" id="188">
+												<TextColor>style:НовыйЦветДействия</TextColor>
+												<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+												<Title formatted="false">
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Выслать пароль для личного кабинета (SMS)</v8:content>
+													</v8:item>
+												</Title>
+												<Hyperlink>true</Hyperlink>
+												<ContextMenu name="нПарольКонтекстноеМеню" id="189"/>
+												<ExtendedTooltip name="нПарольРасширеннаяПодсказка" id="190"/>
+											</LabelDecoration>
+										</ChildItems>
+									</UsualGroup>
+									<UsualGroup name="ГруппаДополнительныеТелефоны" id="339">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Дополнительные телефоны</v8:content>
+											</v8:item>
+										</Title>
+										<TitleTextColor>style:НовыйЦветДействия</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа дополнительные телефоны</v8:content>
+											</v8:item>
+										</ToolTip>
+										<Group>Vertical</Group>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="ГруппаДополнительныеТелефоныРасширеннаяПодсказка" id="340"/>
+										<ChildItems>
+											<UsualGroup name="Группа4" id="352">
+												<Representation>None</Representation>
+												<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="353"/>
+												<ChildItems>
+													<LabelDecoration name="нДополнительныеТелефоны" id="349">
+														<Title formatted="false">
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Дополнительные телефоны</v8:content>
+															</v8:item>
+														</Title>
+														<ContextMenu name="нДополнительныеТелефоныКонтекстноеМеню" id="350"/>
+														<ExtendedTooltip name="нДополнительныеТелефоныРасширеннаяПодсказка" id="351"/>
+													</LabelDecoration>
+													<LabelDecoration name="Декорация1" id="354">
+														<Width>3</Width>
+														<ContextMenu name="Декорация1КонтекстноеМеню" id="355"/>
+														<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="356"/>
+													</LabelDecoration>
+													<LabelDecoration name="ДекорацияДобавитьДополнительныйТелефон" id="341">
+														<TextColor>style:НовыйЦветДействия</TextColor>
+														<Font ref="style:НовыйШрифт" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+														<Title formatted="false">
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>+ Добавить дополнительный телефон</v8:content>
+															</v8:item>
+														</Title>
+														<Hyperlink>true</Hyperlink>
+														<ContextMenu name="ДекорацияДобавитьДополнительныйТелефонКонтекстноеМеню" id="342"/>
+														<ExtendedTooltip name="ДекорацияДобавитьДополнительныйТелефонРасширеннаяПодсказка" id="343"/>
+													</LabelDecoration>
+												</ChildItems>
+											</UsualGroup>
+											<UsualGroup name="ГруппаТелефоны" id="344">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Группа телефоны</v8:content>
+													</v8:item>
+												</Title>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Группа телефоны</v8:content>
+													</v8:item>
+												</ToolTip>
+												<Group>Vertical</Group>
+												<ShowTitle>false</ShowTitle>
+												<ExtendedTooltip name="ГруппаТелефоныРасширеннаяПодсказка" id="345"/>
+											</UsualGroup>
+										</ChildItems>
+									</UsualGroup>
+									<CheckBoxField name="исСогласиеНаСМС" id="314">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Согласен на получение СМС</v8:content>
+											</v8:item>
+										</Title>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<CheckBoxType>Auto</CheckBoxType>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<ContextMenu name="исСогласиеНаСМСКонтекстноеМеню" id="315"/>
+										<ExtendedTooltip name="исСогласиеНаСМСРасширеннаяПодсказка" id="316"/>
+									</CheckBoxField>
+									<CheckBoxField name="СогласенНаWhatsApp" id="357">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Согласен на получение сообщений в WhatsApp</v8:content>
+											</v8:item>
+										</Title>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<CheckBoxType>Auto</CheckBoxType>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<ContextMenu name="СогласенНаWhatsAppКонтекстноеМеню" id="358"/>
+										<ExtendedTooltip name="СогласенНаWhatsAppРасширеннаяПодсказка" id="359"/>
+									</CheckBoxField>
+									<CheckBoxField name="РазрешенаОтправкаEmail" id="363">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Согласен на получение сообщений на Email</v8:content>
+											</v8:item>
+										</Title>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<CheckBoxType>Auto</CheckBoxType>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<ContextMenu name="РазрешенаОтправкаEmailКонтекстноеМеню" id="364"/>
+										<ExtendedTooltip name="РазрешенаОтправкаEmailРасширеннаяПодсказка" id="365"/>
+									</CheckBoxField>
+									<CheckBoxField name="СогласенНаЕГИСЗ" id="371">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Согласен на передачу данных в ЕГИСЗ</v8:content>
+											</v8:item>
+										</Title>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<CheckBoxType>Auto</CheckBoxType>
+										<ContextMenu name="СогласенНаЕГИСЗКонтекстноеМеню" id="372"/>
+										<ExtendedTooltip name="СогласенНаЕГИСЗРасширеннаяПодсказка" id="373"/>
+									</CheckBoxField>
+									<UsualGroup name="ГруппаКонтактыАдрес" id="133">
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа номер карты</v8:content>
+											</v8:item>
+										</ToolTip>
+										<Group>Horizontal</Group>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="ГруппаКонтактыАдресРасширеннаяПодсказка" id="134"/>
+										<ChildItems>
+											<LabelDecoration name="нАдрес" id="135">
+												<Width>20</Width>
+												<TextColor>style:НовыйЦветТекста</TextColor>
+												<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+												<Title formatted="false">
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Адрес</v8:content>
+													</v8:item>
+												</Title>
+												<BorderColor>style:НовыйЦветРамки</BorderColor>
+												<ContextMenu name="нАдресКонтекстноеМеню" id="136"/>
+												<ExtendedTooltip name="нАдресРасширеннаяПодсказка" id="137"/>
+											</LabelDecoration>
+											<InputField name="Адрес" id="138">
+												<DataPath>Объект.Адрес</DataPath>
+												<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+												<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+												<TitleLocation>None</TitleLocation>
+												<AutoMaxWidth>false</AutoMaxWidth>
+												<AutoMaxHeight>false</AutoMaxHeight>
+												<MaxHeight>3</MaxHeight>
+												<MultiLine>false</MultiLine>
+												<EditTextUpdate>OnValueChange</EditTextUpdate>
+												<TextColor>style:НовыйЦветТекста</TextColor>
+												<BorderColor>style:НовыйЦветРамки</BorderColor>
+												<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+												<ContextMenu name="АдресКонтекстноеМеню" id="139"/>
+												<ExtendedTooltip name="АдресРасширеннаяПодсказка" id="140"/>
+											</InputField>
+										</ChildItems>
+									</UsualGroup>
+									<UsualGroup name="ГруппаКонтактыАдресРегистрации" id="320">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа контакты адрес регистрации</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа номер карты</v8:content>
+											</v8:item>
+										</ToolTip>
+										<Group>Horizontal</Group>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="ГруппаКонтактыАдресРегистрацииРасширеннаяПодсказка" id="321"/>
+										<ChildItems>
+											<LabelDecoration name="нАдресРегистрации" id="322">
+												<Width>20</Width>
+												<TextColor>style:НовыйЦветТекста</TextColor>
+												<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+												<Title formatted="false">
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Адрес регистрации</v8:content>
+													</v8:item>
+												</Title>
+												<BorderColor>style:НовыйЦветРамки</BorderColor>
+												<ContextMenu name="нАдресРегистрацииКонтекстноеМеню" id="323"/>
+												<ExtendedTooltip name="нАдресРегистрацииРасширеннаяПодсказка" id="324"/>
+											</LabelDecoration>
+											<InputField name="АдресРегистрации" id="325">
+												<DataPath>Объект.АдресРегистрации</DataPath>
+												<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+												<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+												<TitleLocation>None</TitleLocation>
+												<AutoMaxWidth>false</AutoMaxWidth>
+												<AutoMaxHeight>false</AutoMaxHeight>
+												<MaxHeight>3</MaxHeight>
+												<MultiLine>false</MultiLine>
+												<EditTextUpdate>OnValueChange</EditTextUpdate>
+												<TextColor>style:НовыйЦветТекста</TextColor>
+												<BorderColor>style:НовыйЦветРамки</BorderColor>
+												<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+												<ContextMenu name="АдресРегистрацииКонтекстноеМеню" id="326"/>
+												<ExtendedTooltip name="АдресРегистрацииРасширеннаяПодсказка" id="327"/>
+											</InputField>
+										</ChildItems>
+									</UsualGroup>
+									<UsualGroup name="ГруппаКонтактыЕмаил" id="178">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа контакты емаил</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа контакты емаил</v8:content>
+											</v8:item>
+										</ToolTip>
+										<Group>Horizontal</Group>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="ГруппаКонтактыЕмаилРасширеннаяПодсказка" id="179"/>
+										<ChildItems>
+											<LabelDecoration name="нЭлАдрес" id="180">
+												<Width>20</Width>
+												<TextColor>style:НовыйЦветТекста</TextColor>
+												<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+												<Title formatted="false">
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>E-mail</v8:content>
+													</v8:item>
+												</Title>
+												<BorderColor>style:НовыйЦветРамки</BorderColor>
+												<ContextMenu name="нЭлАдресКонтекстноеМеню" id="181"/>
+												<ExtendedTooltip name="нЭлАдресРасширеннаяПодсказка" id="182"/>
+											</LabelDecoration>
+											<InputField name="EMail" id="183">
+												<DataPath>Объект.EMail</DataPath>
+												<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+												<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+												<TitleLocation>None</TitleLocation>
+												<AutoMaxWidth>false</AutoMaxWidth>
+												<TextColor>style:НовыйЦветТекста</TextColor>
+												<BorderColor>style:НовыйЦветРамки</BorderColor>
+												<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+												<ContextMenu name="EMailКонтекстноеМеню" id="184"/>
+												<ExtendedTooltip name="EMailРасширеннаяПодсказка" id="185"/>
+											</InputField>
+										</ChildItems>
+									</UsualGroup>
+								</ChildItems>
+							</UsualGroup>
+						</ChildItems>
+					</UsualGroup>
+					<UsualGroup name="ГруппаПаспорт" id="103">
+						<Visible>false</Visible>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа паспорт</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа контакты</v8:content>
+							</v8:item>
+						</ToolTip>
+						<Group>Vertical</Group>
+						<ShowTitle>false</ShowTitle>
+						<ExtendedTooltip name="ГруппаПаспортРасширеннаяПодсказка" id="104"/>
+						<ChildItems>
+							<UsualGroup name="ГруппаПоляПаспортов" id="115">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Паспорт</v8:content>
+									</v8:item>
+								</Title>
+								<TitleTextColor>style:ЦветТекстаОсновной</TitleTextColor>
+								<TitleFont ref="style:ШрифтТекстаВыд" height="14" bold="true" italic="false" underline="true" strikeout="false" kind="StyleItem"/>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа поля контактов</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Group>Vertical</Group>
+								<Behavior>Collapsible</Behavior>
+								<CollapsedRepresentationTitle>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Паспорт</v8:content>
+									</v8:item>
+								</CollapsedRepresentationTitle>
+								<Collapsed>true</Collapsed>
+								<ControlRepresentation>Picture</ControlRepresentation>
+								<ExtendedTooltip name="ГруппаПоляПаспортовРасширеннаяПодсказка" id="116"/>
+								<ChildItems>
+									<UsualGroup name="ГруппаПаспортСерия" id="141">
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа номер карты</v8:content>
+											</v8:item>
+										</ToolTip>
+										<Group>Horizontal</Group>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="ГруппаПаспортСерияРасширеннаяПодсказка" id="142"/>
+										<ChildItems>
+											<LabelDecoration name="нПаспортСерия" id="143">
+												<Width>20</Width>
+												<TextColor>style:ЦветТекстаОсновной</TextColor>
+												<Font ref="style:ШрифтТекстаОбыч" height="12" bold="true" kind="StyleItem"/>
+												<Title formatted="false">
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Серия/Номер</v8:content>
+													</v8:item>
+												</Title>
+												<ContextMenu name="нПаспортСерияКонтекстноеМеню" id="144"/>
+												<ExtendedTooltip name="нПаспортСерияРасширеннаяПодсказка" id="145"/>
+											</LabelDecoration>
+											<InputField name="СерияПаспорта" id="146">
+												<DataPath>Объект.СерияПаспорта</DataPath>
+												<TitleLocation>None</TitleLocation>
+												<AutoMaxWidth>false</AutoMaxWidth>
+												<HorizontalStretch>true</HorizontalStretch>
+												<TextColor>style:ЦветТекстаОсновной</TextColor>
+												<Font ref="style:ШрифтТекстаОбыч" height="12" kind="StyleItem"/>
+												<InputHint>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>серия</v8:content>
+													</v8:item>
+												</InputHint>
+												<ContextMenu name="СерияПаспортаКонтекстноеМеню" id="147"/>
+												<ExtendedTooltip name="СерияПаспортаРасширеннаяПодсказка" id="148"/>
+											</InputField>
+											<InputField name="НомерПаспорта" id="122">
+												<DataPath>Объект.НомерПаспорта</DataPath>
+												<TitleTextColor>style:ЦветТекстаОсновной</TitleTextColor>
+												<TitleFont ref="style:ШрифтТекстаВыд" height="14" kind="StyleItem"/>
+												<TitleLocation>None</TitleLocation>
+												<AutoMaxWidth>false</AutoMaxWidth>
+												<HorizontalStretch>true</HorizontalStretch>
+												<TextColor>style:ЦветТекстаОсновной</TextColor>
+												<Font ref="style:ШрифтТекстаОбыч" height="12" kind="StyleItem"/>
+												<InputHint>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>номер</v8:content>
+													</v8:item>
+												</InputHint>
+												<ContextMenu name="НомерПаспортаКонтекстноеМеню" id="123"/>
+												<ExtendedTooltip name="НомерПаспортаРасширеннаяПодсказка" id="124"/>
+											</InputField>
+										</ChildItems>
+									</UsualGroup>
+									<UsualGroup name="ГруппаДатаВыдачиПаспорта" id="160">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа дата выдачи паспорта</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа номер карты</v8:content>
+											</v8:item>
+										</ToolTip>
+										<Group>Horizontal</Group>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="ГруппаДатаВыдачиПаспортаРасширеннаяПодсказка" id="161"/>
+										<ChildItems>
+											<LabelDecoration name="нДатаВыдачиПаспорта" id="162">
+												<Width>20</Width>
+												<TextColor>style:ЦветТекстаОсновной</TextColor>
+												<Font ref="style:ШрифтТекстаОбыч" height="12" bold="true" kind="StyleItem"/>
+												<Title formatted="false">
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Дата выдачи</v8:content>
+													</v8:item>
+												</Title>
+												<ContextMenu name="нДатаВыдачиПаспортаКонтекстноеМеню" id="163"/>
+												<ExtendedTooltip name="нДатаВыдачиПаспортаРасширеннаяПодсказка" id="164"/>
+											</LabelDecoration>
+											<InputField name="ДатаВыдачиПаспорта" id="165">
+												<DataPath>Объект.ДатаВыдачиПаспорта</DataPath>
+												<TitleTextColor>style:ЦветТекстаОсновной</TitleTextColor>
+												<TitleFont ref="style:ШрифтТекстаВыд" height="14" kind="StyleItem"/>
+												<TitleLocation>None</TitleLocation>
+												<AutoMaxWidth>false</AutoMaxWidth>
+												<DropListButton>false</DropListButton>
+												<ChoiceButton>true</ChoiceButton>
+												<TextColor>style:ЦветТекстаОсновной</TextColor>
+												<Font ref="style:ШрифтТекстаОбыч" height="12" kind="StyleItem"/>
+												<ContextMenu name="ДатаВыдачиПаспортаКонтекстноеМеню" id="166"/>
+												<ExtendedTooltip name="ДатаВыдачиПаспортаРасширеннаяПодсказка" id="167"/>
+											</InputField>
+										</ChildItems>
+									</UsualGroup>
+									<UsualGroup name="ГруппаПаспортКодПодразделения" id="168">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа код подразделения выдачи</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа номер карты</v8:content>
+											</v8:item>
+										</ToolTip>
+										<Group>Horizontal</Group>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="ГруппаПаспортКодПодразделенияРасширеннаяПодсказка" id="169"/>
+										<ChildItems>
+											<LabelDecoration name="нКодПодразделенияПаспорт1" id="170">
+												<Width>20</Width>
+												<TextColor>style:ЦветТекстаОсновной</TextColor>
+												<Font ref="style:ШрифтТекстаОбыч" height="12" bold="true" kind="StyleItem"/>
+												<Title formatted="false">
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Код подразделения</v8:content>
+													</v8:item>
+												</Title>
+												<ContextMenu name="нКодПодразделенияПаспорт1КонтекстноеМеню" id="171"/>
+												<ExtendedTooltip name="нКодПодразделенияПаспорт1РасширеннаяПодсказка" id="172"/>
+											</LabelDecoration>
+											<InputField name="КодПодразделения" id="173">
+												<DataPath>Объект.КодПодразделения</DataPath>
+												<TitleLocation>None</TitleLocation>
+												<AutoMaxWidth>false</AutoMaxWidth>
+												<AutoMaxHeight>false</AutoMaxHeight>
+												<HorizontalStretch>true</HorizontalStretch>
+												<Mask>999-999</Mask>
+												<TextColor>style:ЦветТекстаОсновной</TextColor>
+												<Font ref="style:ШрифтТекстаОбыч" height="12" kind="StyleItem"/>
+												<InputHint>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>код подразделения</v8:content>
+													</v8:item>
+												</InputHint>
+												<ContextMenu name="КодПодразделенияКонтекстноеМеню" id="174"/>
+												<ExtendedTooltip name="КодПодразделенияРасширеннаяПодсказка" id="175"/>
+											</InputField>
+										</ChildItems>
+									</UsualGroup>
+									<UsualGroup name="ГруппаПаспортКемВыдан" id="152">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа паспорт кем выдан</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа номер карты</v8:content>
+											</v8:item>
+										</ToolTip>
+										<Group>Horizontal</Group>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="ГруппаПаспортКемВыданРасширеннаяПодсказка" id="153"/>
+										<ChildItems>
+											<LabelDecoration name="нКемВыданПаспорт" id="154">
+												<Width>20</Width>
+												<TextColor>style:ЦветТекстаОсновной</TextColor>
+												<Font ref="style:ШрифтТекстаОбыч" height="12" bold="true" kind="StyleItem"/>
+												<Title formatted="false">
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Выдан</v8:content>
+													</v8:item>
+												</Title>
+												<ContextMenu name="нКемВыданПаспортКонтекстноеМеню" id="155"/>
+												<ExtendedTooltip name="нКемВыданПаспортРасширеннаяПодсказка" id="156"/>
+											</LabelDecoration>
+											<InputField name="КемВыданПаспорт" id="157">
+												<DataPath>Объект.КемВыданПаспорт</DataPath>
+												<TitleLocation>None</TitleLocation>
+												<AutoMaxWidth>false</AutoMaxWidth>
+												<Height>3</Height>
+												<AutoMaxHeight>false</AutoMaxHeight>
+												<MaxHeight>3</MaxHeight>
+												<HorizontalStretch>true</HorizontalStretch>
+												<MultiLine>true</MultiLine>
+												<DropListButton>true</DropListButton>
+												<ChoiceButton>false</ChoiceButton>
+												<ClearButton>false</ClearButton>
+												<OpenButton>false</OpenButton>
+												<CreateButton>false</CreateButton>
+												<ListChoiceMode>true</ListChoiceMode>
+												<TextColor>style:ЦветТекстаОсновной</TextColor>
+												<Font ref="style:ШрифтТекстаОбыч" height="12" kind="StyleItem"/>
+												<InputHint>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>кем выдан</v8:content>
+													</v8:item>
+												</InputHint>
+												<ContextMenu name="КемВыданПаспортКонтекстноеМеню" id="158"/>
+												<ExtendedTooltip name="КемВыданПаспортРасширеннаяПодсказка" id="159"/>
+											</InputField>
+										</ChildItems>
+									</UsualGroup>
+								</ChildItems>
+							</UsualGroup>
+						</ChildItems>
+					</UsualGroup>
+					<UsualGroup name="ГруппаДокументУЛ" id="295">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа Документ, удостоверяющий личность</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа Документ, удостоверяющий личность</v8:content>
+							</v8:item>
+						</ToolTip>
+						<Group>Vertical</Group>
+						<ShowTitle>false</ShowTitle>
+						<ExtendedTooltip name="ГруппаДокументУЛРасширеннаяПодсказка" id="296"/>
+						<ChildItems>
+							<UsualGroup name="ГруппаПоляДокументУЛ" id="297">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Документ, удостоверяющий личность</v8:content>
+									</v8:item>
+								</Title>
+								<TitleTextColor>style:НовыйЦветДействия</TitleTextColor>
+								<TitleFont ref="style:НовыйШрифтАкцента" kind="StyleItem"/>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа Документ, удостоверяющий личность</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Group>AlwaysHorizontal</Group>
+								<Behavior>Collapsible</Behavior>
+								<CollapsedRepresentationTitle>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Документ, удостоверяющий личность</v8:content>
+									</v8:item>
+								</CollapsedRepresentationTitle>
+								<Collapsed>true</Collapsed>
+								<ControlRepresentation>Picture</ControlRepresentation>
+								<ExtendedTooltip name="ГруппаПоляДокументУЛРасширеннаяПодсказка" id="298"/>
+								<ChildItems>
+									<LabelDecoration name="нДокументУЛ" id="299">
+										<Width>20</Width>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Документ</v8:content>
+											</v8:item>
+										</Title>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<ContextMenu name="нДокументУЛКонтекстноеМеню" id="300"/>
+										<ExtendedTooltip name="нДокументУЛРасширеннаяПодсказка" id="301"/>
+									</LabelDecoration>
+									<InputField name="ДокументУЛ" id="302">
+										<DataPath>Объект.ДокументУдостоверяющийЛичность</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TitleLocation>None</TitleLocation>
+										<AutoMaxWidth>false</AutoMaxWidth>
+										<AutoMaxHeight>false</AutoMaxHeight>
+										<HorizontalStretch>true</HorizontalStretch>
+										<DropListButton>false</DropListButton>
+										<ChoiceButton>true</ChoiceButton>
+										<ChoiceButtonRepresentation>ShowInInputField</ChoiceButtonRepresentation>
+										<ClearButton>true</ClearButton>
+										<SpinButton>false</SpinButton>
+										<OpenButton>false</OpenButton>
+										<CreateButton>false</CreateButton>
+										<ChooseType>false</ChooseType>
+										<TextEdit>false</TextEdit>
+										<ChoiceParameterLinks>
+											<xr:Link>
+												<xr:Name>Отбор.Владелец</xr:Name>
+												<xr:DataPath xsi:type="xs:string">1</xr:DataPath>
+												<xr:ValueChange>DontChange</xr:ValueChange>
+											</xr:Link>
+										</ChoiceParameterLinks>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ДокументУЛКонтекстноеМеню" id="303"/>
+										<ExtendedTooltip name="ДокументУЛРасширеннаяПодсказка" id="304"/>
+									</InputField>
+								</ChildItems>
+							</UsualGroup>
+						</ChildItems>
+					</UsualGroup>
+					<UsualGroup name="ГруппаБонусы" id="191">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа бонусы</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа бонусы</v8:content>
+							</v8:item>
+						</ToolTip>
+						<Group>Vertical</Group>
+						<Representation>None</Representation>
+						<ShowTitle>false</ShowTitle>
+						<ExtendedTooltip name="ГруппаБонусыРасширеннаяПодсказка" id="192"/>
+						<ChildItems>
+							<UsualGroup name="ГруппаПоляБонусы" id="204">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Бонусы</v8:content>
+									</v8:item>
+								</Title>
+								<TitleTextColor>style:НовыйЦветДействия</TitleTextColor>
+								<TitleFont ref="style:НовыйШрифтАкцента" kind="StyleItem"/>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа поля бонусы</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Group>Horizontal</Group>
+								<Behavior>Collapsible</Behavior>
+								<CollapsedRepresentationTitle>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Бонусы</v8:content>
+									</v8:item>
+								</CollapsedRepresentationTitle>
+								<Collapsed>true</Collapsed>
+								<ControlRepresentation>Picture</ControlRepresentation>
+								<Representation>None</Representation>
+								<ExtendedTooltip name="ГруппаПоляБонусыРасширеннаяПодсказка" id="205"/>
+								<ChildItems>
+									<LabelDecoration name="нПроцентБонусов" id="201">
+										<Width>20</Width>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Процент</v8:content>
+											</v8:item>
+										</Title>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<ContextMenu name="нПроцентБонусовКонтекстноеМеню" id="202"/>
+										<ExtendedTooltip name="нПроцентБонусовРасширеннаяПодсказка" id="203"/>
+									</LabelDecoration>
+									<InputField name="ПроцентБонусов" id="206">
+										<DataPath>Объект.ПроцентБонусов</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TitleLocation>None</TitleLocation>
+										<Width>4</Width>
+										<AutoMaxWidth>false</AutoMaxWidth>
+										<MaxWidth>20</MaxWidth>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ПроцентБонусовКонтекстноеМеню" id="207"/>
+										<ExtendedTooltip name="ПроцентБонусовРасширеннаяПодсказка" id="208"/>
+									</InputField>
+								</ChildItems>
+							</UsualGroup>
+						</ChildItems>
+					</UsualGroup>
+					<UsualGroup name="ГруппаДопИнформация" id="209">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа бонусы</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа бонусы</v8:content>
+							</v8:item>
+						</ToolTip>
+						<Group>Vertical</Group>
+						<Representation>None</Representation>
+						<ShowTitle>false</ShowTitle>
+						<ExtendedTooltip name="ГруппаДопИнформацияРасширеннаяПодсказка" id="210"/>
+						<ChildItems>
+							<UsualGroup name="ГруппаПоляДопИнформация" id="219">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Дополнительная информация</v8:content>
+									</v8:item>
+								</Title>
+								<TitleTextColor>style:НовыйЦветДействия</TitleTextColor>
+								<TitleFont ref="style:НовыйШрифтАкцента" kind="StyleItem"/>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа поля бонусы</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Group>Vertical</Group>
+								<Behavior>Collapsible</Behavior>
+								<CollapsedRepresentationTitle>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Дополнительная информация</v8:content>
+									</v8:item>
+								</CollapsedRepresentationTitle>
+								<Collapsed>true</Collapsed>
+								<ControlRepresentation>Picture</ControlRepresentation>
+								<Representation>None</Representation>
+								<ExtendedTooltip name="ГруппаПоляДопИнформацияРасширеннаяПодсказка" id="220"/>
+								<ChildItems>
+									<InputField name="Гражданство" id="377">
+										<DataPath>Объект.Гражданство</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TitleLocation>Left</TitleLocation>
+										<HorizontalStretch>true</HorizontalStretch>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ГражданствоКонтекстноеМеню" id="378"/>
+										<ExtendedTooltip name="ГражданствоРасширеннаяПодсказка" id="379"/>
+									</InputField>
+									<UsualGroup name="Группа1" id="269">
+										<Group>Horizontal</Group>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="270"/>
+										<ChildItems>
+											<InputField name="Местность" id="221">
+												<DataPath>Объект.Местность</DataPath>
+												<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+												<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+												<ListChoiceMode>true</ListChoiceMode>
+												<ChoiceList>
+													<xr:Item>
+														<xr:Presentation/>
+														<xr:CheckState>0</xr:CheckState>
+														<xr:Value xsi:type="FormChoiceListDesTimeValue">
+															<Presentation/>
+															<Value xsi:type="xs:string"/>
+														</xr:Value>
+													</xr:Item>
+													<xr:Item>
+														<xr:Presentation/>
+														<xr:CheckState>0</xr:CheckState>
+														<xr:Value xsi:type="FormChoiceListDesTimeValue">
+															<Presentation>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>городская - 1</v8:content>
+																</v8:item>
+															</Presentation>
+															<Value xsi:type="xs:string">городская - 1</Value>
+														</xr:Value>
+													</xr:Item>
+													<xr:Item>
+														<xr:Presentation/>
+														<xr:CheckState>0</xr:CheckState>
+														<xr:Value xsi:type="FormChoiceListDesTimeValue">
+															<Presentation>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>сельская - 2</v8:content>
+																</v8:item>
+															</Presentation>
+															<Value xsi:type="xs:string">сельская - 2</Value>
+														</xr:Value>
+													</xr:Item>
+												</ChoiceList>
+												<TextColor>style:НовыйЦветТекста</TextColor>
+												<BorderColor>style:НовыйЦветРамки</BorderColor>
+												<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+												<ContextMenu name="МестностьКонтекстноеМеню" id="222"/>
+												<ExtendedTooltip name="МестностьРасширеннаяПодсказка" id="223"/>
+											</InputField>
+											<InputField name="КодКатегорииЛьгот" id="233">
+												<DataPath>Объект.КодКатегорииЛьгот</DataPath>
+												<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+												<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+												<Width>5</Width>
+												<AutoMaxWidth>false</AutoMaxWidth>
+												<HorizontalStretch>false</HorizontalStretch>
+												<TextColor>style:НовыйЦветТекста</TextColor>
+												<BorderColor>style:НовыйЦветРамки</BorderColor>
+												<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+												<ContextMenu name="КодКатегорииЛьготКонтекстноеМеню" id="234"/>
+												<ExtendedTooltip name="КодКатегорииЛьготРасширеннаяПодсказка" id="235"/>
+											</InputField>
+										</ChildItems>
+									</UsualGroup>
+									<UsualGroup name="Группа2" id="271">
+										<Group>Horizontal</Group>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="272"/>
+										<ChildItems>
+											<InputField name="ПолисОМССерия" id="227">
+												<DataPath>Объект.ПолисОМССерия</DataPath>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Полис ОМС серия</v8:content>
+													</v8:item>
+												</Title>
+												<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+												<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+												<Width>8</Width>
+												<AutoMaxWidth>false</AutoMaxWidth>
+												<HorizontalStretch>false</HorizontalStretch>
+												<TextColor>style:НовыйЦветТекста</TextColor>
+												<BorderColor>style:НовыйЦветРамки</BorderColor>
+												<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+												<ContextMenu name="ПолисОМССерияКонтекстноеМеню" id="228"/>
+												<ExtendedTooltip name="ПолисОМССерияРасширеннаяПодсказка" id="229"/>
+											</InputField>
+											<InputField name="ПолисОМСНомер" id="224">
+												<DataPath>Объект.ПолисОМСНомер</DataPath>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>номер</v8:content>
+													</v8:item>
+												</Title>
+												<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+												<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+												<Width>20</Width>
+												<AutoMaxWidth>false</AutoMaxWidth>
+												<HorizontalStretch>false</HorizontalStretch>
+												<TextColor>style:НовыйЦветТекста</TextColor>
+												<BorderColor>style:НовыйЦветРамки</BorderColor>
+												<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+												<ContextMenu name="ПолисОМСНомерКонтекстноеМеню" id="225"/>
+												<ExtendedTooltip name="ПолисОМСНомерРасширеннаяПодсказка" id="226"/>
+											</InputField>
+										</ChildItems>
+									</UsualGroup>
+									<InputField name="ПолисСтраховая" id="230">
+										<DataPath>Объект.ПолисСтраховая</DataPath>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Страховая компания</v8:content>
+											</v8:item>
+										</Title>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ПолисСтраховаяКонтекстноеМеню" id="231"/>
+										<ExtendedTooltip name="ПолисСтраховаяРасширеннаяПодсказка" id="232"/>
+									</InputField>
+									<InputField name="СНИЛС" id="317">
+										<DataPath>Объект.СНИЛС</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TitleLocation>Left</TitleLocation>
+										<HorizontalStretch>true</HorizontalStretch>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="СНИЛСКонтекстноеМеню" id="318"/>
+										<ExtendedTooltip name="СНИЛСРасширеннаяПодсказка" id="319"/>
+									</InputField>
+									<InputField name="ИНН" id="283">
+										<DataPath>Объект.ИНН</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TitleLocation>Left</TitleLocation>
+										<HorizontalStretch>true</HorizontalStretch>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ИННКонтекстноеМеню" id="284"/>
+										<ExtendedTooltip name="ИННРасширеннаяПодсказка" id="285"/>
+									</InputField>
+									<InputField name="СемейноеПоложение" id="236">
+										<DataPath>Объект.СемейноеПоложение</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ListChoiceMode>true</ListChoiceMode>
+										<ChoiceList>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation/>
+													<Value xsi:type="xs:string"/>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>состоит в зарегистрированном браке – 1</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:string">состоит в зарегистрированном браке – 1</Value>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>не состоит в браке – 2</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:string">не состоит в браке – 2</Value>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>неизвестно – 3</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:string">неизвестно – 3</Value>
+												</xr:Value>
+											</xr:Item>
+										</ChoiceList>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="СемейноеПоложениеКонтекстноеМеню" id="237"/>
+										<ExtendedTooltip name="СемейноеПоложениеРасширеннаяПодсказка" id="238"/>
+									</InputField>
+									<InputField name="Образование" id="239">
+										<DataPath>Объект.Образование</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ListChoiceMode>true</ListChoiceMode>
+										<ChoiceList>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation/>
+													<Value xsi:type="xs:string"/>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>общее: дошкольное – 1</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:string">общее: дошкольное – 1</Value>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>общее: начальное – 2</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:string">общее: начальное – 2</Value>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>общее: основное – 3</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:string">общее: основное – 3</Value>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>общее: среднее – 4</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:string">общее: среднее – 4</Value>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>профессиональное: среднее – 5</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:string">профессиональное: среднее – 5</Value>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>профессиональное: высшее – 6</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:string">профессиональное: высшее – 6</Value>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>неизвестно – 7</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:string">неизвестно – 7</Value>
+												</xr:Value>
+											</xr:Item>
+										</ChoiceList>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ОбразованиеКонтекстноеМеню" id="240"/>
+										<ExtendedTooltip name="ОбразованиеРасширеннаяПодсказка" id="241"/>
+									</InputField>
+									<InputField name="Занятость" id="242">
+										<DataPath>Объект.Занятость</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ListChoiceMode>true</ListChoiceMode>
+										<ChoiceList>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation/>
+													<Value xsi:type="xs:string"/>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>работает – 1</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:string">работает – 1</Value>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>проходит военную службу и приравненную к ней службу – 2</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:string">проходит военную службу и приравненную к ней службу – 2</Value>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>пенсионер(ка) – 3</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:string">пенсионер(ка) – 3</Value>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>студент(ка) – 4</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:string">студент(ка) – 4</Value>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>не работает – 5</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:string">не работает – 5</Value>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>прочие – 6</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:string">прочие – 6</Value>
+												</xr:Value>
+											</xr:Item>
+										</ChoiceList>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ЗанятостьКонтекстноеМеню" id="243"/>
+										<ExtendedTooltip name="ЗанятостьРасширеннаяПодсказка" id="244"/>
+									</InputField>
+									<InputField name="ДляДетей" id="380">
+										<DataPath>Объект.ДляДетей</DataPath>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Заполняется для детей</v8:content>
+											</v8:item>
+										</Title>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ListChoiceMode>true</ListChoiceMode>
+										<ChoiceList>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation/>
+													<Value xsi:type="xs:string"/>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>дошкольник, орагнизован – 7</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:string">дошкольник, орагнизован – 7</Value>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>дошкольник, не организован – 8</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:string">дошкольник, не организован – 8</Value>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>школьник – 9</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:string">школьник – 9</Value>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>ребенок-сирота – 10</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:string">ребенок-сирота – 10</Value>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>без попечения родителей – 11</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:string">без попечения родителей – 11</Value>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>проживающий в организации для детей-сирот – 12</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:string">проживающий в организации для детей-сирот – 12</Value>
+												</xr:Value>
+											</xr:Item>
+										</ChoiceList>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ДляДетейКонтекстноеМеню" id="381"/>
+										<ExtendedTooltip name="ДляДетейРасширеннаяПодсказка" id="382"/>
+									</InputField>
+									<InputField name="ИнвалидностьУдалить" id="245">
+										<ReadOnly>true</ReadOnly>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Инвалидность (не использается, будет удалено)</v8:content>
+											</v8:item>
+										</Title>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ИнвалидностьУдалитьКонтекстноеМеню" id="246"/>
+										<ExtendedTooltip name="ИнвалидностьУдалитьРасширеннаяПодсказка" id="247"/>
+									</InputField>
+									<InputField name="Инвалидность" id="386">
+										<DataPath>Объект.Инвалидность</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ИнвалидностьКонтекстноеМеню" id="387"/>
+										<ExtendedTooltip name="ИнвалидностьРасширеннаяПодсказка" id="388"/>
+									</InputField>
+									<InputField name="МестоРаботы" id="248">
+										<DataPath>Объект.МестоРаботы</DataPath>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Место работы/учебы</v8:content>
+											</v8:item>
+										</Title>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="МестоРаботыКонтекстноеМеню" id="249"/>
+										<ExtendedTooltip name="МестоРаботыРасширеннаяПодсказка" id="250"/>
+									</InputField>
+									<InputField name="Профессия" id="292">
+										<DataPath>Объект.Профессия</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ПрофессияКонтекстноеМеню" id="293"/>
+										<ExtendedTooltip name="ПрофессияРасширеннаяПодсказка" id="294"/>
+									</InputField>
+									<InputField name="Должность" id="251">
+										<DataPath>Объект.Должность</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ДолжностьКонтекстноеМеню" id="252"/>
+										<ExtendedTooltip name="ДолжностьРасширеннаяПодсказка" id="253"/>
+									</InputField>
+									<InputField name="ИЭМК_Должность" id="368">
+										<DataPath>Объект.ИЭМК_Должность</DataPath>
+										<Visible>false</Visible>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Должность</v8:content>
+											</v8:item>
+										</Title>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<OpenButton>false</OpenButton>
+										<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ИЭМК_ДолжностьКонтекстноеМеню" id="369"/>
+										<ExtendedTooltip name="ИЭМК_ДолжностьРасширеннаяПодсказка" id="370"/>
+									</InputField>
+									<InputField name="ВредныеРаботы" id="308">
+										<DataPath>Объект.ВредныеРаботы</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ВредныеРаботыКонтекстноеМеню" id="309"/>
+										<ExtendedTooltip name="ВредныеРаботыРасширеннаяПодсказка" id="310"/>
+									</InputField>
+									<InputField name="СтажРаботы" id="311">
+										<DataPath>Объект.СтажРаботы</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="СтажРаботыКонтекстноеМеню" id="312"/>
+										<ExtendedTooltip name="СтажРаботыРасширеннаяПодсказка" id="313"/>
+									</InputField>
+									<InputField name="СтруктурноеПодразделение" id="286">
+										<DataPath>Объект.СтруктурноеПодразделение</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="СтруктурноеПодразделениеКонтекстноеМеню" id="287"/>
+										<ExtendedTooltip name="СтруктурноеПодразделениеРасширеннаяПодсказка" id="288"/>
+									</InputField>
+									<InputField name="ЦехОтделПодразделение" id="289">
+										<DataPath>Объект.ЦехОтделПодразделение</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ЦехОтделПодразделениеКонтекстноеМеню" id="290"/>
+										<ExtendedTooltip name="ЦехОтделПодразделениеРасширеннаяПодсказка" id="291"/>
+									</InputField>
+									<InputField name="ИзменениеМестаРаботы" id="254">
+										<DataPath>Объект.ИзменениеМестаРаботы</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ИзменениеМестаРаботыКонтекстноеМеню" id="255"/>
+										<ExtendedTooltip name="ИзменениеМестаРаботыРасширеннаяПодсказка" id="256"/>
+									</InputField>
+									<InputField name="ИзменениеМестаРегистрации" id="257">
+										<DataPath>Объект.ИзменениеМестаРегистрации</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="ИзменениеМестаРегистрацииКонтекстноеМеню" id="258"/>
+										<ExtendedTooltip name="ИзменениеМестаРегистрацииРасширеннаяПодсказка" id="259"/>
+									</InputField>
+									<UsualGroup name="Группа3" id="273">
+										<Group>Horizontal</Group>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="274"/>
+										<ChildItems>
+											<InputField name="ГруппаКрови" id="260">
+												<DataPath>Объект.ГруппаКрови</DataPath>
+												<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+												<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+												<TextColor>style:НовыйЦветТекста</TextColor>
+												<BorderColor>style:НовыйЦветРамки</BorderColor>
+												<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+												<ContextMenu name="ГруппаКровиКонтекстноеМеню" id="261"/>
+												<ExtendedTooltip name="ГруппаКровиРасширеннаяПодсказка" id="262"/>
+											</InputField>
+											<InputField name="РезусФактор" id="263">
+												<DataPath>Объект.РезусФактор</DataPath>
+												<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+												<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+												<TextColor>style:НовыйЦветТекста</TextColor>
+												<BorderColor>style:НовыйЦветРамки</BorderColor>
+												<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+												<ContextMenu name="РезусФакторКонтекстноеМеню" id="264"/>
+												<ExtendedTooltip name="РезусФакторРасширеннаяПодсказка" id="265"/>
+											</InputField>
+											<InputField name="АнтигенK1" id="374">
+												<DataPath>Объект.АнтигенK1СистемыKell</DataPath>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Антиген K1 системы Kell</v8:content>
+													</v8:item>
+												</Title>
+												<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+												<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+												<TextColor>style:НовыйЦветТекста</TextColor>
+												<BorderColor>style:НовыйЦветРамки</BorderColor>
+												<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+												<ContextMenu name="АнтигенK1КонтекстноеМеню" id="375"/>
+												<ExtendedTooltip name="АнтигенK1РасширеннаяПодсказка" id="376"/>
+											</InputField>
+										</ChildItems>
+									</UsualGroup>
+									<CheckBoxField name="РадиационномуОблучение" id="383">
+										<DataPath>Объект.ПодвергсяРадиационномуОблучению</DataPath>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Подвергся радиационному облучению</v8:content>
+											</v8:item>
+										</Title>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<CheckBoxType>Auto</CheckBoxType>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<ContextMenu name="РадиационномуОблучениеКонтекстноеМеню" id="384"/>
+										<ExtendedTooltip name="РадиационномуОблучениеРасширеннаяПодсказка" id="385"/>
+									</CheckBoxField>
+									<InputField name="АллергическиеРеакции" id="266">
+										<DataPath>Объект.АллергическиеРеакции</DataPath>
+										<TitleTextColor>style:НовыйЦветТекста</TitleTextColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<TitleLocation>Left</TitleLocation>
+										<HorizontalStretch>true</HorizontalStretch>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="АллергическиеРеакцииКонтекстноеМеню" id="267"/>
+										<ExtendedTooltip name="АллергическиеРеакцииРасширеннаяПодсказка" id="268"/>
+									</InputField>
+								</ChildItems>
+							</UsualGroup>
+						</ChildItems>
+					</UsualGroup>
+				</ChildItems>
+			</UsualGroup>
+		</ChildItems>
+		<Attributes>
+			<Attribute name="Объект" id="1000001">
+				<Type>
+					<v8:Type>cfg:CatalogObject.Пациенты</v8:Type>
+				</Type>
+				<MainAttribute>true</MainAttribute>
+				<SavedData>true</SavedData>
+			</Attribute>
+		</Attributes>
+	</BaseForm>
+</Form>

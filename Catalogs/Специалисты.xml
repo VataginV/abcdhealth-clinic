@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="c0335e7c-2ade-4cf3-a3fb-6a27b2d1bca4">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.Специалисты" category="Object">
+				<xr:TypeId>ad36c08b-c26a-4dd5-8dab-cef0edcacf2f</xr:TypeId>
+				<xr:ValueId>1c9f747c-a8f5-47c2-89fa-53156f93db5e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.Специалисты" category="Ref">
+				<xr:TypeId>1bb71e3c-95ae-44ed-bc3a-614e3a3fdbe8</xr:TypeId>
+				<xr:ValueId>9a909346-a76f-43eb-8bac-c38ef002e69a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.Специалисты" category="Selection">
+				<xr:TypeId>69a4740f-431e-4346-b696-12b248c7bed3</xr:TypeId>
+				<xr:ValueId>e218e771-713c-4b33-9420-713313dc6fd7</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.Специалисты" category="List">
+				<xr:TypeId>bd343bb5-3846-4611-8756-49f4f80a9ddf</xr:TypeId>
+				<xr:ValueId>0dc0a9cf-ec81-4dad-9b2e-472f4dae3431</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.Специалисты" category="Manager">
+				<xr:TypeId>38590d36-36fc-4f9c-bff0-02384b2f2362</xr:TypeId>
+				<xr:ValueId>e68f07da-c10c-4eed-bc36-f6a3c52afa69</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>Специалисты</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>6556965e-8741-426f-b272-743008bc63b3</ExtendedConfigurationObject>
+			<DescriptionLength>50</DescriptionLength>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

@@ -1,0 +1,355 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Group>Horizontal</Group>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<ChildItems>
+		<Pages name="Страницы" id="63">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>None</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="64"/>
+			<ChildItems>
+				<Page name="СтраницаПодменаПоиск" id="67">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Подмена поиск</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница подмена поиск</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтраницаПодменаПоискРасширеннаяПодсказка" id="68"/>
+					<ChildItems>
+						<Table name="СписокОбъединения" id="69">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="СписокОбъединенияКонтекстноеМеню" id="70"/>
+							<AutoCommandBar name="СписокОбъединенияКоманднаяПанель" id="71">
+								<ChildItems>
+									<Button name="СписокОбъединенияОбъединитьСписок" id="88">
+										<Type>CommandBarButton</Type>
+										<CommandName>0</CommandName>
+										<TextColor>style:НовыйЦветТекстаСветлый</TextColor>
+										<BackColor>style:НовыйЦветДействия</BackColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ExtendedTooltip name="СписокОбъединенияОбъединитьСписокРасширеннаяПодсказка" id="89"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="СписокОбъединенияРасширеннаяПодсказка" id="72"/>
+							<SearchStringAddition name="СписокОбъединенияСтрокаПоиска" id="73">
+								<AdditionSource>
+									<Item>СписокОбъединения</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокОбъединенияСтрокаПоискаКонтекстноеМеню" id="74"/>
+								<ExtendedTooltip name="СписокОбъединенияСтрокаПоискаРасширеннаяПодсказка" id="75"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СписокОбъединенияСостояниеПросмотра" id="76">
+								<AdditionSource>
+									<Item>СписокОбъединения</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокОбъединенияСостояниеПросмотраКонтекстноеМеню" id="77"/>
+								<ExtendedTooltip name="СписокОбъединенияСостояниеПросмотраРасширеннаяПодсказка" id="78"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СписокОбъединенияУправлениеПоиском" id="79">
+								<AdditionSource>
+									<Item>СписокОбъединения</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокОбъединенияУправлениеПоискомКонтекстноеМеню" id="80"/>
+								<ExtendedTooltip name="СписокОбъединенияУправлениеПоискомРасширеннаяПодсказка" id="81"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="СписокОбъединенияКод" id="90">
+									<TitleTextColor>style:НовыйЦветТекстаСветлый</TitleTextColor>
+									<TitleBackColor>style:НовыйЦветДействия</TitleBackColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<EditMode>EnterOnInput</EditMode>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BackColor>style:НовыйЦветТекстаСветлый</BackColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="СписокОбъединенияКодКонтекстноеМеню" id="91"/>
+									<ExtendedTooltip name="СписокОбъединенияКодРасширеннаяПодсказка" id="92"/>
+								</InputField>
+								<InputField name="СписокОбъединенияПациент" id="82">
+									<TitleTextColor>style:НовыйЦветТекстаСветлый</TitleTextColor>
+									<TitleBackColor>style:НовыйЦветДействия</TitleBackColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<EditMode>EnterOnInput</EditMode>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BackColor>style:НовыйЦветТекстаСветлый</BackColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="СписокОбъединенияПациентКонтекстноеМеню" id="83"/>
+									<ExtendedTooltip name="СписокОбъединенияПациентРасширеннаяПодсказка" id="84"/>
+								</InputField>
+								<InputField name="СписокОбъединенияДатаРождения" id="93">
+									<TitleTextColor>style:НовыйЦветТекстаСветлый</TitleTextColor>
+									<TitleBackColor>style:НовыйЦветДействия</TitleBackColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<EditMode>EnterOnInput</EditMode>
+									<TextColor>style:НовыйЦветТекста</TextColor>
+									<BackColor>style:НовыйЦветТекстаСветлый</BackColor>
+									<BorderColor>style:НовыйЦветРамки</BorderColor>
+									<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+									<ContextMenu name="СписокОбъединенияДатаРожденияКонтекстноеМеню" id="94"/>
+									<ExtendedTooltip name="СписокОбъединенияДатаРожденияРасширеннаяПодсказка" id="95"/>
+								</InputField>
+								<CheckBoxField name="СписокОбъединенияОсновной" id="85">
+									<TitleTextColor>style:НовыйЦветТекстаСветлый</TitleTextColor>
+									<TitleBackColor>style:НовыйЦветДействия</TitleBackColor>
+									<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="СписокОбъединенияОсновнойКонтекстноеМеню" id="86"/>
+									<ExtendedTooltip name="СписокОбъединенияОсновнойРасширеннаяПодсказка" id="87"/>
+								</CheckBoxField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>СписокДублейПациент</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>СписокДублейДатаРождения</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>СписокДублейФИО</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>СписокДублейКоличествоСсылок</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>СписокДублейОсновной</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">СписокДублей.Основной</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">style:ЦветКнопкиОтжатой</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветТекста</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">style:ЦветТекстаОсновной</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
+	</Attributes>
+	<BaseForm version="2.20">
+		<Group>Horizontal</Group>
+		<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+			<Autofill>false</Autofill>
+		</AutoCommandBar>
+		<ChildItems>
+			<Pages name="Страницы" id="63">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Страницы</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Страницы</v8:content>
+					</v8:item>
+				</ToolTip>
+				<PagesRepresentation>None</PagesRepresentation>
+				<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="64"/>
+				<ChildItems>
+					<Page name="СтраницаПодменаПоиск" id="67">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Подмена поиск</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Страница подмена поиск</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="СтраницаПодменаПоискРасширеннаяПодсказка" id="68"/>
+						<ChildItems>
+							<Table name="СписокОбъединения" id="69">
+								<Representation>List</Representation>
+								<AutoInsertNewRow>true</AutoInsertNewRow>
+								<EnableStartDrag>true</EnableStartDrag>
+								<EnableDrag>true</EnableDrag>
+								<FileDragMode>AsFile</FileDragMode>
+								<RowFilter xsi:nil="true"/>
+								<ContextMenu name="СписокОбъединенияКонтекстноеМеню" id="70"/>
+								<AutoCommandBar name="СписокОбъединенияКоманднаяПанель" id="71">
+									<ChildItems>
+										<Button name="СписокОбъединенияОбъединитьСписок" id="88">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<TextColor>style:НовыйЦветТекстаСветлый</TextColor>
+											<BackColor>style:НовыйЦветДействия</BackColor>
+											<BorderColor>style:НовыйЦветРамки</BorderColor>
+											<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+											<ExtendedTooltip name="СписокОбъединенияОбъединитьСписокРасширеннаяПодсказка" id="89"/>
+										</Button>
+									</ChildItems>
+								</AutoCommandBar>
+								<ExtendedTooltip name="СписокОбъединенияРасширеннаяПодсказка" id="72"/>
+								<SearchStringAddition name="СписокОбъединенияСтрокаПоиска" id="73">
+									<AdditionSource>
+										<Item>СписокОбъединения</Item>
+										<Type>SearchStringRepresentation</Type>
+									</AdditionSource>
+									<ContextMenu name="СписокОбъединенияСтрокаПоискаКонтекстноеМеню" id="74"/>
+									<ExtendedTooltip name="СписокОбъединенияСтрокаПоискаРасширеннаяПодсказка" id="75"/>
+								</SearchStringAddition>
+								<ViewStatusAddition name="СписокОбъединенияСостояниеПросмотра" id="76">
+									<AdditionSource>
+										<Item>СписокОбъединения</Item>
+										<Type>ViewStatusRepresentation</Type>
+									</AdditionSource>
+									<ContextMenu name="СписокОбъединенияСостояниеПросмотраКонтекстноеМеню" id="77"/>
+									<ExtendedTooltip name="СписокОбъединенияСостояниеПросмотраРасширеннаяПодсказка" id="78"/>
+								</ViewStatusAddition>
+								<SearchControlAddition name="СписокОбъединенияУправлениеПоиском" id="79">
+									<AdditionSource>
+										<Item>СписокОбъединения</Item>
+										<Type>SearchControl</Type>
+									</AdditionSource>
+									<ContextMenu name="СписокОбъединенияУправлениеПоискомКонтекстноеМеню" id="80"/>
+									<ExtendedTooltip name="СписокОбъединенияУправлениеПоискомРасширеннаяПодсказка" id="81"/>
+								</SearchControlAddition>
+								<ChildItems>
+									<InputField name="СписокОбъединенияКод" id="90">
+										<TitleTextColor>style:НовыйЦветТекстаСветлый</TitleTextColor>
+										<TitleBackColor>style:НовыйЦветДействия</TitleBackColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<EditMode>EnterOnInput</EditMode>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BackColor>style:НовыйЦветТекстаСветлый</BackColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="СписокОбъединенияКодКонтекстноеМеню" id="91"/>
+										<ExtendedTooltip name="СписокОбъединенияКодРасширеннаяПодсказка" id="92"/>
+									</InputField>
+									<InputField name="СписокОбъединенияПациент" id="82">
+										<TitleTextColor>style:НовыйЦветТекстаСветлый</TitleTextColor>
+										<TitleBackColor>style:НовыйЦветДействия</TitleBackColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<EditMode>EnterOnInput</EditMode>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BackColor>style:НовыйЦветТекстаСветлый</BackColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="СписокОбъединенияПациентКонтекстноеМеню" id="83"/>
+										<ExtendedTooltip name="СписокОбъединенияПациентРасширеннаяПодсказка" id="84"/>
+									</InputField>
+									<InputField name="СписокОбъединенияДатаРождения" id="93">
+										<TitleTextColor>style:НовыйЦветТекстаСветлый</TitleTextColor>
+										<TitleBackColor>style:НовыйЦветДействия</TitleBackColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<EditMode>EnterOnInput</EditMode>
+										<TextColor>style:НовыйЦветТекста</TextColor>
+										<BackColor>style:НовыйЦветТекстаСветлый</BackColor>
+										<BorderColor>style:НовыйЦветРамки</BorderColor>
+										<Font ref="style:НовыйШрифт" kind="StyleItem"/>
+										<ContextMenu name="СписокОбъединенияДатаРожденияКонтекстноеМеню" id="94"/>
+										<ExtendedTooltip name="СписокОбъединенияДатаРожденияРасширеннаяПодсказка" id="95"/>
+									</InputField>
+									<CheckBoxField name="СписокОбъединенияОсновной" id="85">
+										<TitleTextColor>style:НовыйЦветТекстаСветлый</TitleTextColor>
+										<TitleBackColor>style:НовыйЦветДействия</TitleBackColor>
+										<TitleFont ref="style:НовыйШрифт" kind="StyleItem"/>
+										<EditMode>EnterOnInput</EditMode>
+										<CheckBoxType>Auto</CheckBoxType>
+										<ContextMenu name="СписокОбъединенияОсновнойКонтекстноеМеню" id="86"/>
+										<ExtendedTooltip name="СписокОбъединенияОсновнойРасширеннаяПодсказка" id="87"/>
+									</CheckBoxField>
+								</ChildItems>
+							</Table>
+						</ChildItems>
+					</Page>
+				</ChildItems>
+			</Pages>
+		</ChildItems>
+		<Attributes>
+			<ConditionalAppearance>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>СписокДублейПациент</dcsset:field>
+						</dcsset:item>
+						<dcsset:item>
+							<dcsset:field>СписокДублейДатаРождения</dcsset:field>
+						</dcsset:item>
+						<dcsset:item>
+							<dcsset:field>СписокДублейФИО</dcsset:field>
+						</dcsset:item>
+						<dcsset:item>
+							<dcsset:field>СписокДублейКоличествоСсылок</dcsset:field>
+						</dcsset:item>
+						<dcsset:item>
+							<dcsset:field>СписокДублейОсновной</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">СписокДублей.Основной</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветФона</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">style:ЦветКнопкиОтжатой</dcscor:value>
+						</dcscor:item>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветТекста</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">style:ЦветТекстаОсновной</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+			</ConditionalAppearance>
+		</Attributes>
+	</BaseForm>
+</Form>

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="0218d4b4-8eae-4821-8e7c-86eff059b3a5">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ИЭМК_ДолжностиВрачей" category="Object">
+				<xr:TypeId>89b66ead-6970-4594-88c5-5448cb6db54b</xr:TypeId>
+				<xr:ValueId>939d829d-b8e7-485d-a75f-0d7ccef2f3b3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ИЭМК_ДолжностиВрачей" category="Ref">
+				<xr:TypeId>6c41f79b-5c0b-46d7-ace5-c88b3a2c8f73</xr:TypeId>
+				<xr:ValueId>02445437-f54b-43df-9575-4ea31c26740d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ИЭМК_ДолжностиВрачей" category="Selection">
+				<xr:TypeId>84dabc72-7ca5-4ce9-9647-1f7261cf28fe</xr:TypeId>
+				<xr:ValueId>fd6c97f0-43b4-4f49-bd72-966c28fb4eac</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ИЭМК_ДолжностиВрачей" category="List">
+				<xr:TypeId>a9dc8873-740b-4fea-b6ab-4afd8e6ca7d4</xr:TypeId>
+				<xr:ValueId>fb00fb88-1064-4835-ba81-fb8be237d1ef</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ИЭМК_ДолжностиВрачей" category="Manager">
+				<xr:TypeId>43d56bbb-ca44-49cb-9f0b-0e036d146948</xr:TypeId>
+				<xr:ValueId>dd66a390-0665-4e22-b36a-d2c08addb3b3</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ИЭМК_ДолжностиВрачей</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>d18f7fea-5e2b-40df-a90e-16b6e0cbf62e</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

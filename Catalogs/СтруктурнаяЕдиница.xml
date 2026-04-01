@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="f70a962d-f1cd-4b9f-9737-ac77164ecbdb">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.СтруктурнаяЕдиница" category="Object">
+				<xr:TypeId>9a1f8d24-a65f-48bb-8c7f-4f0c1bf1bc73</xr:TypeId>
+				<xr:ValueId>335ae7cf-a93f-4eb8-ab8a-af6433191b7a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.СтруктурнаяЕдиница" category="Ref">
+				<xr:TypeId>276bb439-cef3-49b6-94dd-7d3ca2c4fdfe</xr:TypeId>
+				<xr:ValueId>ee9e9ddc-1d20-41c5-8886-e332ef432c35</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.СтруктурнаяЕдиница" category="Selection">
+				<xr:TypeId>3f613726-433d-4257-9b07-5ef73235507b</xr:TypeId>
+				<xr:ValueId>5a782540-7538-40ca-9c43-8d9cb9c860f2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.СтруктурнаяЕдиница" category="List">
+				<xr:TypeId>d38d9967-b632-4e2b-8e27-1ec4a1c95308</xr:TypeId>
+				<xr:ValueId>27bdf230-934a-4138-ba18-96e248aa3088</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.СтруктурнаяЕдиница" category="Manager">
+				<xr:TypeId>6231097e-342d-4ef8-b9d9-605946ec050c</xr:TypeId>
+				<xr:ValueId>68ea8242-018d-489f-a5ab-e3a1939187bb</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СтруктурнаяЕдиница</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>098fc6db-0b7c-4564-9bd3-3bfafbc40a0b</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

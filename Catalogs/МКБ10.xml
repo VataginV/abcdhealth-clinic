@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="259fb859-3966-4b72-8020-49d1bff8748a">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.МКБ10" category="Object">
+				<xr:TypeId>25fa1659-c52a-472c-b1a1-01e435674b78</xr:TypeId>
+				<xr:ValueId>6cd71156-36f4-4c7b-a12b-aee77cd70f68</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.МКБ10" category="Ref">
+				<xr:TypeId>89fac5a1-2d13-4941-833f-56a50975afd3</xr:TypeId>
+				<xr:ValueId>a0488eca-ee07-4a48-b4bc-749b3e8ce7a9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.МКБ10" category="Selection">
+				<xr:TypeId>974e45ab-80ab-4158-8c94-51070c687eef</xr:TypeId>
+				<xr:ValueId>47ba15b3-eff7-41bd-84d4-72698cdb086a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.МКБ10" category="List">
+				<xr:TypeId>009a9e5a-ca44-45b3-b4b4-a78c8a59f825</xr:TypeId>
+				<xr:ValueId>340dc290-5a37-4bbc-8056-05a70b44ab70</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.МКБ10" category="Manager">
+				<xr:TypeId>6eff0964-683f-4ef1-bdad-e651a195e66b</xr:TypeId>
+				<xr:ValueId>3daeef4f-9031-4cf8-ae32-1005771c5be2</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>МКБ10</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>fc91dc32-8b3e-4796-98e5-118afa5ed093</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

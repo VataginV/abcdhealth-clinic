@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="500890d4-bd17-4dab-ad9f-4e1247ef8ac8">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ИЭМК_ИсходыЗаболеваний" category="Object">
+				<xr:TypeId>127b94a8-ba34-4364-b811-616559e43439</xr:TypeId>
+				<xr:ValueId>af0cdef1-4b98-4791-8cf9-eba2e334bb94</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ИЭМК_ИсходыЗаболеваний" category="Ref">
+				<xr:TypeId>061301e6-2bd9-41c9-b30a-343a4ea89961</xr:TypeId>
+				<xr:ValueId>3aaa5424-37b6-4378-a13b-ecf945bc9e96</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ИЭМК_ИсходыЗаболеваний" category="Selection">
+				<xr:TypeId>2329b0c5-2d67-4bf7-8635-ee392e946ba8</xr:TypeId>
+				<xr:ValueId>ca933adf-9819-40db-8453-b930b0ea242c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ИЭМК_ИсходыЗаболеваний" category="List">
+				<xr:TypeId>df978fba-1b27-4c22-bd38-2c4e49fa0cf1</xr:TypeId>
+				<xr:ValueId>56992cf6-01a2-4a47-8f87-75447bc8fef7</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ИЭМК_ИсходыЗаболеваний" category="Manager">
+				<xr:TypeId>6dee3c93-9c2b-4355-88c6-c4387f5d3e5f</xr:TypeId>
+				<xr:ValueId>8423df6f-71e9-440a-8111-0a8cac154f61</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ИЭМК_ИсходыЗаболеваний</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>d38e7e4d-48d3-4b7a-9b13-3d0e97a62c65</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

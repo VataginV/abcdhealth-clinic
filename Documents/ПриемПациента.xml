@@ -1,0 +1,692 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="a77a04ca-e192-41b4-92c6-a5fe95794910">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ПриемПациента" category="Object">
+				<xr:TypeId>63d6332d-e0c8-4b81-8147-a40330cece0c</xr:TypeId>
+				<xr:ValueId>8999b1d9-572d-4b4f-91a8-f1cc9e4c6287</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ПриемПациента" category="Ref">
+				<xr:TypeId>c3ffc3ac-943a-4c5b-a32e-ab5ef8052950</xr:TypeId>
+				<xr:ValueId>47304594-a740-4eee-a1bb-f78eaa82e8b2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ПриемПациента" category="Selection">
+				<xr:TypeId>c3f68628-d20f-4a48-be30-f29094c26b6d</xr:TypeId>
+				<xr:ValueId>d8000308-f851-48ab-b0be-d078b5864146</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ПриемПациента" category="List">
+				<xr:TypeId>a7b5701a-4b56-4efc-a841-69ca7f249ba2</xr:TypeId>
+				<xr:ValueId>0614bb0a-5195-4230-b763-3d2c020a1dd5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ПриемПациента" category="Manager">
+				<xr:TypeId>33f27f05-a112-4bd6-91cb-db897ceaa1e5</xr:TypeId>
+				<xr:ValueId>d2edde72-9ee1-46d8-8e4f-45d06586c7d1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ПриемПациента</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>6fc0d9db-302d-47f0-a8be-1fce49fc63e4</ExtendedConfigurationObject>
+			<NumberType>String</NumberType>
+			<NumberLength>9</NumberLength>
+			<NumberAllowedLength>Variable</NumberAllowedLength>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="81e88b7e-0321-4ada-8111-b8c4e2011d87">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Специалист</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>3a24ed06-3628-4547-a660-9d55ca737aff</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Специалисты</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="7f7ff2ba-c47c-4d1d-bfc7-6f6472e5c6b8">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>HTML</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>59e86603-e336-4a7c-9a79-065386986bf9</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="b2b8d927-ee3a-4607-88fc-2f216ee5eda1">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Протокол</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>12cece9a-fda8-45aa-b18d-5a94d011e085</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ШаблоныПротоколов</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="649a6516-4a71-4141-9421-6e1864710691">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Пациент</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>0f870212-54bb-4788-858a-a751f6e6f33e</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Пациенты</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="bdf0ef42-ac98-43d9-9929-479dd3c5891e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Автор</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d08259c2-a3c4-4205-b42e-af22cfa0d7d1</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Пользователи</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="e0dece46-2e54-4baf-9cfe-7dcd4a3793f7">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДокументОснование</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>07dcfc25-6ce8-41d6-90e0-35e112f3ccfe</ExtendedConfigurationObject>
+					<Type>
+						<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="73451c57-e075-45f6-895e-d5bed4e99d48">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Распечатан</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f7fced2f-a06e-414c-a3a5-16b94327b741</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="139a8125-3f31-49cd-9858-d1d3f8b6c591">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИЭМК_СпециальностьСпециалиста</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d4952fef-310e-4aad-83df-bc6f5e4fb720</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ИЭМК_СпециальностиВрачей</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="7671af8c-9302-4932-960e-3c354e344fa3">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КомментарийПроверки</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>9d5acf86-f993-47fa-a6c4-831bb71554e3</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="df00f118-5dc3-4c92-b19d-5d052b2ac4a9">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Методика</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>3a85f064-6978-4637-abbf-7f38be0b7b46</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Методики</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="12844941-4c59-411b-a97d-b851447e0e80">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИЭМК_ВидОбращения</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>33339c24-69b7-4cb2-8cb3-c52e0433a5c8</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ИЭМК_ВидыОбращенийПациентов</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="da141e50-96a2-49d7-b584-b801dfd95528">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДатаВремяПриема</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>505dc64d-25a2-4fb0-aa87-89feb469cd5a</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="27759d22-414a-4bdc-ad6b-b6ba71f26b30">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЭтоТалон</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>45c0994d-a410-44e7-9fee-d2c82b380c4e</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="f6a66abc-bf1c-47dc-8298-06c6de591a35">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИЭМК_ДолжностьСпециалиста</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>449422f4-9fe3-4354-8af3-dd679f77e654</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ИЭМК_ДолжностиВрачей</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="64f50b26-7613-496f-be88-54260c9348f0">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИЭМК_МестоОказания</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>476c394b-5e6f-4c0f-949d-37e37e670359</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ИЭМК_МестоОказанияМедицинскойПомощи</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="7f1c92fc-17d1-46e3-8a14-7ec7e02bec66">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИЭМК_СостояниеПациента</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>02426556-4962-410a-81b2-27f5600dfebf</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ИЭМК_СтепеньТяжестиСостоянияПациента</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="814bfaf4-934c-464c-ba88-d33888d13861">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИЭМК_ИсходЗаболевания</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>9d1ea34f-7663-43c6-8b97-c4d4b6a0396a</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ИЭМК_ИсходыЗаболеваний</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="66d4d2ef-df93-4c41-925c-bea74a624030">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Оценка</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>782b70cf-10ed-4a63-bc1f-5746b3edce2c</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="e2bd6b1d-2cdd-45c2-a13b-e6d1406cacf7">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИЭМК_ДиагнозНаправления</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>fa528395-149d-43c1-a24a-7bc9d2b77d86</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.МКБ10</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="f6358ba5-2e9f-4849-8186-31f37e219b65">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Проверил</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>cef41968-902f-465b-b742-386c5fec7171</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Пользователи</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="e1e03231-5512-49f0-8d9d-4d8b41241c79">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДатаПроверки</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>80eda590-e836-4d33-9fd7-bf9b34e3a867</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Form>ФормаДокумента</Form>
+			<TabularSection uuid="9411d1d1-109d-42a1-9803-4aadb13d37f7">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.ПриемПациента.СписаниеТоваров" category="TabularSection">
+						<xr:TypeId>284b9491-5824-4322-ab84-fd85713cae03</xr:TypeId>
+						<xr:ValueId>3f537e1e-0438-441a-b17f-6c27a959a5d5</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.ПриемПациента.СписаниеТоваров" category="TabularSectionRow">
+						<xr:TypeId>c79fdc11-c02a-46ca-aace-5ba340041568</xr:TypeId>
+						<xr:ValueId>4fc9739c-a56f-445c-8a40-286a83230bc5</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СписаниеТоваров</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>fe2ee6a3-eb5b-48e9-8d61-556c719f9b1a</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="29c92625-b8a5-47b7-9354-bc3a00811e26">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Товар</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>58d2869d-8290-4532-af45-febd8423c9cf</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.Товары</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="eb0d6cb8-6fec-4587-81ec-f19d2f722980">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ЕдиницаИзмерения</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>7f7c2eb5-16e8-45ed-b772-eefb8ede1cd3</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.ЕдиницыИзмерения</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="e4db9576-9ca2-49ef-84e7-4a81d452b10c">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Количество</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>d22cca41-2e7c-4832-9775-c297ea9429c1</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:decimal</v8:Type>
+								<v8:NumberQualifiers>
+									<v8:Digits>15</v8:Digits>
+									<v8:FractionDigits>3</v8:FractionDigits>
+									<v8:AllowedSign>Any</v8:AllowedSign>
+								</v8:NumberQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+			<TabularSection uuid="5fd0fc3c-35f4-48e1-8b5b-209d9a488d86">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.ПриемПациента.Услуги" category="TabularSection">
+						<xr:TypeId>019908d6-de89-48f9-824f-57e0d3eb7708</xr:TypeId>
+						<xr:ValueId>db6b70ab-181c-4820-914f-cd2849197759</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.ПриемПациента.Услуги" category="TabularSectionRow">
+						<xr:TypeId>e8791f73-c15d-47a5-804b-b661fed74984</xr:TypeId>
+						<xr:ValueId>78e1fda7-dea7-4a09-8b6d-6fb61de3bff2</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Услуги</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>fe8fac1d-ed0a-440d-b938-ea15cc68bb51</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="cc9a58e9-52ef-483f-9391-cf7212e8dd2c">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Услуга</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>0e94495e-7b91-4962-a586-420f3b69542a</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.Услуги</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="5014ccb2-35a9-46fb-957a-65db19abd1f9">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Зуб</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>1b5bc834-d14c-4245-804e-c1280c5e6667</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.Зубы</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="a4843c19-01fe-417b-880b-8e32d5d001b7">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Количество</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>c425c687-71f6-459d-80a4-26a043e2f0ca</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:decimal</v8:Type>
+								<v8:NumberQualifiers>
+									<v8:Digits>10</v8:Digits>
+									<v8:FractionDigits>2</v8:FractionDigits>
+									<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+								</v8:NumberQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+			<TabularSection uuid="044322e7-2add-4263-9fe4-d7142beca1e9">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.ПриемПациента.Диагнозы" category="TabularSection">
+						<xr:TypeId>c50c40d1-7d12-47eb-99d4-45410ae9568a</xr:TypeId>
+						<xr:ValueId>5a6a420c-00e5-4886-87f1-c08920f896d7</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.ПриемПациента.Диагнозы" category="TabularSectionRow">
+						<xr:TypeId>0bf48af9-5032-4b27-be48-c541c07c85a4</xr:TypeId>
+						<xr:ValueId>351dc582-8066-4ebb-9204-fe536716793f</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Диагнозы</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8408b461-1f2f-4dbf-95bf-614929802063</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="eb19758f-9fcf-405a-8158-e3868c97e826">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ВпервыеВыявлен</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>da0132c0-8b9e-4b70-b2b7-12c006bb1789</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:boolean</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="8a6049e4-7895-471b-9d68-86b0172a3c4f">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Профессиональный</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>a28b2ca8-f2cd-48ea-9cec-03364f892c4c</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:boolean</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="2a59cdcb-e079-4a9a-a6b4-f5aae48f5bfc">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Диагноз</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>74aed6a2-fa0d-41da-995b-43726f953771</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.МКБ10</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="8a27aadc-3c6f-4902-8795-e727af262ddb">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Основной</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>a42165ae-ecf1-4d0f-b1bc-2dd7eec207c3</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:boolean</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+			<TabularSection uuid="aa142ea1-5ff9-4e3b-8ff0-d3a0b4abca69">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.ПриемПациента.ИЭМК_ВыявленныеПатологии" category="TabularSection">
+						<xr:TypeId>59f96c7c-be82-425b-953f-dc4af2db6c7d</xr:TypeId>
+						<xr:ValueId>0f929ff9-af4c-4df2-9fc7-e5e4a8686cce</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.ПриемПациента.ИЭМК_ВыявленныеПатологии" category="TabularSectionRow">
+						<xr:TypeId>c57799ed-8ad0-4825-a4bf-2985bbb04468</xr:TypeId>
+						<xr:ValueId>d95192d2-d2d3-41c0-8f02-5f8932819f1b</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИЭМК_ВыявленныеПатологии</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>657834f4-07e3-4da7-87c1-bb3f6feb8255</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="a7ec52c5-b85f-41f0-8a92-3d15f6b2903b">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Патология</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>a04cae87-2b4f-4425-9fb8-a0be86d89092</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.ИЭМК_ВыявленныеПатологии</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+			<TabularSection uuid="77610ffb-6674-497c-a920-6d5de51edecd">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.ПриемПациента.РеквизитыПротокола" category="TabularSection">
+						<xr:TypeId>19cca3be-0437-4b8c-9f80-a0046e1dac47</xr:TypeId>
+						<xr:ValueId>72f235af-9eb5-44e8-985a-c9ee5d50cbab</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.ПриемПациента.РеквизитыПротокола" category="TabularSectionRow">
+						<xr:TypeId>20a775b3-4468-4e77-9d72-3881fa8d1e8d</xr:TypeId>
+						<xr:ValueId>425ed126-20d8-4900-b853-db66bdbb8d1a</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>РеквизитыПротокола</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8523dc74-957c-481a-a031-7947e490351a</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="172e980f-62d5-4838-92cc-03abfdb17b3d">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>РеквизитПротокола</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>e44e6a5e-ed73-44a2-80f7-abec81e7a146</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:ChartOfCharacteristicTypesRef.РеквизитыПротокола</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="d946ed27-4781-4658-a885-d7227a82d4f8">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ЗначениеРеквизита</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>be36baa0-92aa-46c0-9b7b-7ceee09c377e</ExtendedConfigurationObject>
+							<Type>
+								<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+			<TabularSection uuid="dbadd2c8-89cb-4fc8-a436-77acbe51e3c6">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.ПриемПациента.Рекомендации" category="TabularSection">
+						<xr:TypeId>67a3a9b6-1b95-4abf-88cc-d2f84ccd4299</xr:TypeId>
+						<xr:ValueId>a8b2ddb0-32ed-447d-9f55-d889458112c1</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.ПриемПациента.Рекомендации" category="TabularSectionRow">
+						<xr:TypeId>7d4700f7-531f-4942-ad20-6d49eb9c44f6</xr:TypeId>
+						<xr:ValueId>2c2302bd-930c-4d00-a3ee-9901f0ef2bae</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Рекомендации</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>bab816e7-ceaa-4b32-b924-64cfe07ba37e</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="11069411-7baf-4063-8c4c-149c92d9a6b1">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Комментарий</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>b1504ff4-71f8-4ecc-bd1d-47951ffb471a</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:string</v8:Type>
+								<v8:StringQualifiers>
+									<v8:Length>500</v8:Length>
+									<v8:AllowedLength>Variable</v8:AllowedLength>
+								</v8:StringQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="fe2cd509-fe33-4c72-8b07-105f2ca18eae">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Услуга</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>4c23dfb7-1da2-418e-8a4b-32c093d5a5b4</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.Услуги</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="947172ae-7188-44ee-947f-840454ff5ec7">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>РекомендуемаяДата</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>869b43b6-a926-44c7-937f-1b5f5b57923f</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:dateTime</v8:Type>
+								<v8:DateQualifiers>
+									<v8:DateFractions>DateTime</v8:DateFractions>
+								</v8:DateQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="12a5afd9-28a7-4370-81b4-17a6452738c7">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ТекстНазначения</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>ca30ea6c-0ddc-4aab-8be1-d7b929f2ae45</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:string</v8:Type>
+								<v8:StringQualifiers>
+									<v8:Length>0</v8:Length>
+									<v8:AllowedLength>Variable</v8:AllowedLength>
+								</v8:StringQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+			<TabularSection uuid="eb006183-7cf6-45c5-88d7-46cda763f56d">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.ПриемПациента.ИЭМК_ИнструментальныеИсследования" category="TabularSection">
+						<xr:TypeId>6c201608-bf74-42c2-bf82-67ba3774ba80</xr:TypeId>
+						<xr:ValueId>70e4a56f-f62e-40cd-a1de-c31f3cc2491a</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.ПриемПациента.ИЭМК_ИнструментальныеИсследования" category="TabularSectionRow">
+						<xr:TypeId>4d3edd88-e2e1-4124-81a8-b20da85bb234</xr:TypeId>
+						<xr:ValueId>0abded61-6ff6-4c52-ae8a-92f44b9eda37</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИЭМК_ИнструментальныеИсследования</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>b0d70eb2-c722-4104-97e7-444c8d795d36</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="028f2247-11e3-4040-8d7e-db936fea885f">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Исследование</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>866e9ed7-12cf-4c4a-8f3f-736d183cc6eb</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.ИЭМК_ФедеральныйСправочникИнструментальныхДиагностическихИсследований</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>
